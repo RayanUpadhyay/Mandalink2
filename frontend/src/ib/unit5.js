@@ -159,6 +159,58 @@ export const UNIT5 = {
         items: [['也许就是明天词典里的正式词语', 'may be tomorrow\'s dictionary words'], ['短短两个字', 'in just two characters'], ['这不是流行语的错，而是使用场合的问题', 'it is not the buzzwords\' fault, but a question of where they are used']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '我的两个名字',
+      textType: '散文 Personal essay',
+      meta: [['作者', '周安妮']],
+      paragraphs: [
+        '我有两个名字。在学校，老师和同学叫我Annie；回到家，妈妈叫我"安安"。小时候，我以为这只是两个称呼；长大以后才发现，这两个名字背后，是两个不太一样的我。',
+        '我出生在温哥华，父母是从广州来的移民。在家里，我们说粤语；出了家门，我说英语。我的英语没有口音，同学们常常忘了我是华人。可是每次填表格，看到"母语"那一栏，我都会犹豫很久：我的母语到底是哪一种？',
+        '十二岁那年，妈妈坚持送我去周末中文学校。我很不情愿：别的同学周六在踢球、看电影，我却要坐在教室里写汉字。有一次，我把"安"字下面的"女"写成了"子"，老师笑着说："你把自己写成\'字\'了。"全班哄堂大笑，我却难过得想哭。',
+        '真正改变我的，是十五岁那年回广州看外婆。外婆不会说英语，我的粤语也只够说几句简单的话。在她生病住院的那几天，我很想告诉她我有多爱她，却怎么也找不到合适的词。那种说不出口的感觉，比任何一次考试失败都让我难受。',
+        '从那以后，我开始认真学中文，还主动用粤语跟妈妈聊天。现在，我写的汉字还是不太好看，说话也偶尔会夹着英文，但我不再觉得自己"不够中国"或者"不够加拿大"。Annie和安安，都是我。两种语言不是把我分成了两半，而是让我比别人多了一个世界。'
+      ],
+      words: [
+        ['称呼', 'chēnghu', 'form of address, name'], ['移民', 'yímín', 'immigrant'], ['粤语', 'yuèyǔ', 'Cantonese'],
+        ['口音', 'kǒuyīn', 'accent'], ['华人', 'huárén', 'ethnic Chinese person'], ['表格', 'biǎogé', 'form'],
+        ['母语', 'mǔyǔ', 'mother tongue'], ['坚持', 'jiānchí', 'to insist'], ['不情愿', 'bù qíngyuàn', 'unwilling, reluctant'],
+        ['哄堂大笑', 'hōngtáng dàxiào', 'the whole room bursts out laughing'], ['外婆', 'wàipó', 'grandmother (mother\'s mother)'], ['住院', 'zhùyuàn', 'to be in hospital'],
+        ['合适', 'héshì', 'suitable, right'], ['说不出口', 'shuō bu chū kǒu', 'cannot bring oneself to say'], ['偶尔', 'ǒu\'ěr', 'occasionally'],
+        ['分成', 'fēnchéng', 'to split into']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 'u5thq1', type: 'short', q: '1. 在家里，妈妈叫作者什么？', accept: ['安安'], model: '安安' },
+            { id: 'u5thq2', type: 'short', q: '2. 作者的父母是从哪里来的？', accept: ['广州'], model: '广州' },
+            { id: 'u5thq3', type: 'short', q: '3. 填表格的时候，作者为什么会犹豫？', accept: ['母语'], model: '她不知道自己的母语到底是哪一种。' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 'u5thq4', type: 'short', q: '4. 作者为什么不愿意去中文学校？', accept: ['踢球', '看电影', '周六'], model: '别的同学周六在踢球、看电影，她却要坐在教室里写汉字。' },
+            { id: 'u5thq5', type: 'short', q: '5. 作者把"安"字写成了哪个字？', accept: ['字'], model: '"字"' },
+            { id: 'u5thq6', type: 'short', q: '6. 文中哪个成语的意思是"整个房间的人一起大笑"？', accept: ['哄堂大笑'], model: '哄堂大笑' },
+            { id: 'u5thq7', type: 'short', q: '7. 外婆住院的时候，作者遇到了什么困难？', accept: ['找不到合适的词', '说不出口', '合适的词'], model: '她很想告诉外婆自己有多爱她，却找不到合适的词。' }
+          ] },
+        { instr: '根据⑤，回答下面的问题。', instrEn: 'Using paragraph 5, answer the question.',
+          questions: [
+            { id: 'u5thq8', type: 'short', q: '8. 作者现在怎样看自己的两种语言？', accept: ['多了一个世界', '世界'], model: '两种语言不是把她分成两半，而是让她比别人多了一个世界。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 'u5thtf', type: 'tf', items: [
+            { n: 9, stem: '作者说英语有口音。', answer: false, accept: ['没有口音'], model: '我的英语没有口音。' },
+            { n: 10, stem: '作者的外婆会说英语。', answer: false, accept: ['不会说英语'], model: '外婆不会说英语。' },
+            { n: 11, stem: '作者现在说话有时候还会夹着英文。', answer: true, accept: ['偶尔', '夹着英文'], model: '说话也偶尔会夹着英文。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['这两个名字背后，是两个不太一样的我', 'behind these two names are two rather different versions of me'], ['比任何一次考试失败都让我难受', 'hurt more than failing any exam'], ['让我比别人多了一个世界', 'gave me one more world than other people have']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
