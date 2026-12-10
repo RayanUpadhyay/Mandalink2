@@ -137,3 +137,5 @@ The original app already stored users in Postgres with the same `users` shape (`
 ## Author
 
 Built by **Rayan Upadhyay** · [rayanupadhyay.com](https://rayanupadhyay.com)
+
+Built with minor help from Claude Code. Claude Code helped write IB Chinese units in the course format I set up, fix bugs, make the site installable on phones, and connect the Android app to mandalink.org.
