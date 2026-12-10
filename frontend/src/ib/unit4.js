@@ -166,6 +166,64 @@ export const UNIT4 = {
         items: [['压力一点儿也不比其他运动员小', 'the pressure is no less than any other athlete\'s'], ['就算当不了职业选手', 'even if I can\'t become a professional player'], ['我不是一时冲动', 'this isn\'t a passing impulse']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '奶奶的"广场舞团"',
+      textType: '散文 Personal essay',
+      meta: [['作者', '林晓']],
+      paragraphs: [
+        '说到"次文化"，很多人首先想到的是年轻人：说唱、滑板、二次元。可是在我家小区的广场上，每天晚上七点，都会准时上演另一种次文化——奶奶和她的广场舞队。',
+        '奶奶今年六十八岁，退休以前是纺织厂的工人。刚退休那年，她整天待在家里看电视，话越来越少，医生说她有点儿抑郁。后来，邻居刘阿姨拉她去广场跳舞。她一开始很不好意思，只敢站在最后一排跟着比划。',
+        '没想到，两年以后，奶奶成了队里的"编舞老师"。她把网上的流行歌曲改成适合老人的慢节奏，自己设计动作，还用手机拍视频，发到队员的微信群里，让大家回家练习。为了学剪辑视频，她甚至让我教了她整整一个星期。',
+        '当然，广场舞也给奶奶带来过烦恼。音乐声音太大，楼上的年轻人投诉过好几次；有一次，还有人从窗户里扔下了一个装满水的塑料袋。奶奶没有吵，而是带着队员挨家挨户去道歉。后来大家商量好：晚上八点半以前结束，把音量调小，还改用了蓝牙耳机——没错，现在她们是戴着耳机跳舞的。',
+        '以前，我总觉得广场舞很"土"，跟我们年轻人的文化完全不一样。现在我明白了，不管是滑板少年还是广场舞奶奶，大家想要的东西其实差不多：一群懂自己的朋友，一个属于自己的地方，和一种"我还在热烈地生活"的感觉。'
+      ],
+      words: [
+        ['次文化', 'cìwénhuà', 'subculture'], ['说唱', 'shuōchàng', 'rap'], ['二次元', 'èrcìyuán', 'anime and comics fandom'],
+        ['准时', 'zhǔnshí', 'on time'], ['退休', 'tuìxiū', 'to retire'], ['纺织厂', 'fǎngzhīchǎng', 'textile mill'],
+        ['抑郁', 'yìyù', 'depressed'], ['比划', 'bǐhua', 'to copy moves with one\'s hands'], ['编舞', 'biānwǔ', 'to choreograph'],
+        ['节奏', 'jiézòu', 'rhythm, tempo'], ['剪辑', 'jiǎnjí', 'to edit (video)'], ['烦恼', 'fánnǎo', 'trouble, worry'],
+        ['投诉', 'tóusù', 'to complain (formally)'], ['挨家挨户', 'āijiā āihù', 'door to door'], ['道歉', 'dàoqiàn', 'to apologise'],
+        ['音量', 'yīnliàng', 'volume'], ['土', 'tǔ', 'uncool, old-fashioned'], ['热烈', 'rèliè', 'passionate, full of life']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 'u4thq1', type: 'short', q: '1. 作者提到了哪些年轻人的次文化？写出两种。', parts: [
+              { label: '(i)', accept: ['说唱', '滑板', '二次元'], model: '说唱' },
+              { label: '(ii)', accept: ['说唱', '滑板', '二次元'], model: '滑板 / 二次元' }
+            ] },
+            { id: 'u4thq2', type: 'short', q: '2. 奶奶刚退休的时候是什么状态？', accept: ['看电视', '话越来越少', '抑郁'], model: '整天在家看电视，话越来越少，有点儿抑郁。' },
+            { id: 'u4thq3', type: 'short', q: '3. 文中哪个词的意思是"用手做动作，跟着别人学"？', accept: ['比划'], model: '比划' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 'u4thq4', type: 'short', q: '4. 两年以后，奶奶在舞队里做什么？', accept: ['编舞'], model: '当"编舞老师"：改歌、设计动作、拍视频发到微信群里。' },
+            { id: 'u4thq5', type: 'short', q: '5. 奶奶为什么让作者教了她一个星期？', accept: ['剪辑'], model: '为了学剪辑视频。' },
+            { id: 'u4thq6', type: 'short', q: '6. 舞队和邻居商量好了哪些办法？写出两种。', parts: [
+              { label: '(i)', accept: ['八点半', '音量', '调小', '耳机'], model: '晚上八点半以前结束' },
+              { label: '(ii)', accept: ['八点半', '音量', '调小', '耳机'], model: '把音量调小 / 改用蓝牙耳机' }
+            ] }
+          ] },
+        { instr: '根据⑤，回答下面的问题。', instrEn: 'Using paragraph 5, answer the questions.',
+          questions: [
+            { id: 'u4thq7', type: 'short', q: '7. 作者以前觉得广场舞怎么样？', accept: ['土'], model: '很"土"，跟年轻人的文化完全不一样。' },
+            { id: 'u4thq8', type: 'short', q: '8. 作者认为，不同次文化的人都想要什么？写出一样。', accept: ['朋友', '地方', '热烈地生活'], model: '一群懂自己的朋友 / 一个属于自己的地方 / "我还在热烈地生活"的感觉' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 'u4thtf', type: 'tf', items: [
+            { n: 9, stem: '奶奶第一次去跳舞就站在第一排。', answer: false, accept: ['最后一排'], model: '她一开始很不好意思，只敢站在最后一排跟着比划。' },
+            { n: 10, stem: '有人扔塑料袋以后，奶奶跟邻居吵了一架。', answer: false, accept: ['没有吵', '道歉'], model: '奶奶没有吵，而是带着队员挨家挨户去道歉。' },
+            { n: 11, stem: '现在奶奶的舞队是戴着耳机跳舞的。', answer: true, accept: ['耳机'], model: '现在她们是戴着耳机跳舞的。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['准时上演另一种次文化', 'another subculture takes the stage, right on time'], ['挨家挨户去道歉', 'went door to door to apologise'], ['"我还在热烈地生活"的感觉', 'the feeling that "I am still living life to the full"']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
