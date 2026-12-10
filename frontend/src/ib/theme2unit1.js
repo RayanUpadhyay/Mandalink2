@@ -161,6 +161,65 @@ export const T2UNIT1 = {
         items: [['学一样新本领', 'learn a new skill'], ['做好的东西可以带回家给家人尝尝', 'take what you make home for your family to taste'], ['名额有限', 'places are limited']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '学会无聊',
+      textType: '散文 Personal essay',
+      meta: [['作者', '陈默']],
+      paragraphs: [
+        '上初中以后，我的周末就被排得满满的：星期六上午数学补习，下午钢琴课；星期天上午英语，下午游泳。剩下的一点点时间，我都用来刷短视频。我以为这就是充实，直到那次去外婆家的火车。',
+        '那是一趟要坐六个小时的慢车。上车不到半个小时，我的手机就没电了，充电器又忘在了家里。我看了看窗外，又看了看车厢，心里一阵发慌：接下来的五个半小时，我要干什么？',
+        '一开始，我坐立不安，每隔几分钟就想摸一摸口袋里的手机。后来，没有别的办法，我只好看着窗外发呆。田野、河流、小站，一个一个往后退。对面座位的老爷爷见我无聊，跟我下起了象棋，还讲了他年轻时当铁路工人的故事。不知不觉，火车就到站了。',
+        '那天晚上，我躺在外婆家的床上回想这一天，忽然发现，我已经很久没有这样"什么都不做"了。而就在那几个小时里，我想到了一个作文题目，记住了老爷爷说的一句话，还第一次认真地看了家乡的田野。',
+        '后来我读到，有心理学家认为，适当的无聊能让大脑休息，人在发呆的时候，反而更容易产生新的想法。我不知道这是不是真的，但从那以后，我开始给自己留出一点儿"空白时间"：不安排任何事，也不拿手机，就让自己无聊一会儿。',
+        '休闲，并不一定要做什么特别的事。有时候，学会无聊，也是一种本领。'
+      ],
+      words: [
+        ['补习', 'bǔxí', 'extra tuition'], ['充实', 'chōngshí', 'full, rich, fulfilling'], ['慢车', 'mànchē', 'slow train'],
+        ['充电器', 'chōngdiànqì', 'charger'], ['车厢', 'chēxiāng', 'train carriage'], ['发慌', 'fāhuāng', 'to feel panicky'],
+        ['坐立不安', 'zuòlì bù\'ān', 'restless, on edge'], ['发呆', 'fādāi', 'to stare into space'], ['田野', 'tiányě', 'fields, countryside'],
+        ['象棋', 'xiàngqí', 'Chinese chess'], ['铁路', 'tiělù', 'railway'], ['不知不觉', 'bùzhī bùjué', 'without realising'],
+        ['心理学家', 'xīnlǐxuéjiā', 'psychologist'], ['适当', 'shìdàng', 'appropriate, the right amount'], ['产生', 'chǎnshēng', 'to produce, to give rise to'],
+        ['空白', 'kòngbái', 'blank, empty']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't2u1thq1', type: 'short', q: '1. 作者星期六要上什么课？写出两种。', parts: [
+              { label: '(i)', accept: ['数学', '补习'], model: '数学补习' },
+              { label: '(ii)', accept: ['钢琴'], model: '钢琴课' }
+            ] },
+            { id: 't2u1thq2', type: 'short', q: '2. 以前，作者用剩下的时间做什么？', accept: ['短视频', '刷'], model: '刷短视频。' },
+            { id: 't2u1thq3', type: 'short', q: '3. 在火车上，作者遇到了什么问题？', accept: ['没电', '充电器'], model: '手机没电了，充电器又忘在了家里。' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't2u1thq4', type: 'short', q: '4. 文中哪个成语的意思是"坐着、站着都不安心"？', accept: ['坐立不安'], model: '坐立不安' },
+            { id: 't2u1thq5', type: 'short', q: '5. 对面座位的老爷爷做了什么？写出一件。', accept: ['象棋', '故事', '铁路'], model: '跟作者下象棋 / 讲他年轻时当铁路工人的故事' },
+            { id: 't2u1thq6', type: 'short', q: '6. 在火车上的那几个小时里，作者有什么收获？写出两点。', parts: [
+              { label: '(i)', accept: ['作文', '一句话', '田野'], model: '想到了一个作文题目' },
+              { label: '(ii)', accept: ['作文', '一句话', '田野'], model: '记住了老爷爷说的一句话 / 认真地看了家乡的田野' }
+            ] }
+          ] },
+        { instr: '根据⑤和⑥，回答下面的问题。', instrEn: 'Using paragraphs 5–6, answer the questions.',
+          questions: [
+            { id: 't2u1thq7', type: 'short', q: '7. 有心理学家认为，适当的无聊有什么好处？', accept: ['大脑休息', '新的想法'], model: '能让大脑休息，人在发呆的时候更容易产生新的想法。' },
+            { id: 't2u1thq8', type: 'short', q: '8. 作者说的"空白时间"是什么样的时间？', accept: ['不安排', '不拿手机'], model: '不安排任何事，也不拿手机，让自己无聊一会儿。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 't2u1thtf', type: 'tf', items: [
+            { n: 9, stem: '作者以前认为，排满的周末很充实。', answer: true, accept: ['以为这就是充实', '充实'], model: '我以为这就是充实。' },
+            { n: 10, stem: '火车上的时间过得很慢，作者一路上都很无聊。', answer: false, accept: ['不知不觉'], model: '不知不觉，火车就到站了。' },
+            { n: 11, stem: '作者完全相信心理学家的说法。', answer: false, accept: ['不知道这是不是真的'], model: '我不知道这是不是真的。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['被排得满满的', 'was packed full'], ['一个一个往后退', 'slipped backwards one after another'], ['学会无聊，也是一种本领', 'learning to be bored is a skill too']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
