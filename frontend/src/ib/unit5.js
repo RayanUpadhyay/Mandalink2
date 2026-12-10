@@ -1,0 +1,165 @@
+// IB Chinese B — Theme 1 Identities, Unit 5 语言与身份认同 Language and Identity.
+// Same structure, section order, question formats and word counts as Units 1 to 4 (the iChinese 3
+// coursebook formula). All passages, scripts and questions are original to Mandalink.
+// Question types are documented at the top of unit1.js; TEXT_TYPES (the writing format guides) live there too.
+
+export const UNIT5 = {
+  id: 'u5',
+  themeNo: 1,
+  themeZh: '身份认同',
+  themeEn: 'Identities',
+  no: 5,
+  zh: '语言与身份认同',
+  en: 'Language and Identity',
+  intro: '我们说的语言，决定了我们怎样表达自己，也影响着别人怎样看我们。本单元通过母语、方言、网络流行语和手语等话题，探讨语言和身份认同的关系。',
+  sections: [
+    // ---------------------------------------------------------------- Text 1
+    {
+      id: 'text1', kind: 'text', level: 'SL',
+      label: '课文一', labelEn: 'Text 1',
+      title: '我家的"中英文大杂烩"',
+      textType: '邮件 Email',
+      meta: [['发件人', '李安娜'], ['收件人', '王小雪'], ['标题', '我家的"中英文大杂烩"']],
+      paragraphs: [
+        '小雪：你好！好久没联系了。上次你问我，在伦敦生活了五年，中文会不会退步。今天我就跟你说说我家的"语言故事"。',
+        '在家里，我和弟弟说话常常是中英文夹在一起的，比如"我今天的homework太多了"、"这个周末我们去shopping吧"。爸爸妈妈听得懂，可是奶奶从中国来看我们的时候，一句也听不明白，还以为我们在说暗号。',
+        '那次以后，我觉得很{{6}}。我{{7}}发现，自己很多词只会用英文说，比如"作业"和"购物"，我都要想一会儿才说得出来。{{8}}，我给自己定了一个规矩：在家只说中文，说错了也没关系。弟弟一开始很不{{9}}，可是一个月以后，我们俩的中文都进步了不少，奶奶在视频里{{10}}夸我们。',
+        '我现在明白了，语言不只是交流的工具。我说中文的时候，就会想起奶奶包的饺子、春节的鞭炮声，好像离家乡近了一点儿。如果我把中文忘了，就好像丢掉了自己的一部分。',
+        '你呢？你在国际学校每天说英文，会不会也遇到这样的问题？等你回信！安娜'
+      ],
+      words: [
+        ['大杂烩', 'dàzáhuì', 'hotchpotch, mixture'], ['联系', 'liánxì', 'to keep in touch'], ['退步', 'tuìbù', 'to get worse, to slip'],
+        ['夹', 'jiā', 'to mix in, to squeeze in between'], ['暗号', 'ànhào', 'secret code'], ['惭愧', 'cánkuì', 'ashamed'],
+        ['购物', 'gòuwù', 'shopping'], ['进步', 'jìnbù', 'to improve'], ['夸', 'kuā', 'to praise'],
+        ['交流', 'jiāoliú', 'to communicate'], ['工具', 'gōngjù', 'tool'], ['鞭炮', 'biānpào', 'firecrackers'],
+        ['家乡', 'jiāxiāng', 'hometown'], ['国际学校', 'guójì xuéxiào', 'international school']
+      ],
+      groups: [
+        { instr: '根据①，填写下面的表格。', instrEn: 'Using paragraph 1, complete the table.',
+          questions: [{ id: 'u5t1q1', type: 'table', rows: [
+            { label: '1. 写邮件的人', accept: ['安娜', '李安娜'], model: '李安娜' },
+            { label: '2. 安娜现在在哪里生活', accept: ['伦敦'], model: '伦敦' },
+            { label: '3. 她在那里生活了多久', accept: ['五年', '5年'], model: '五年' }
+          ] }] },
+        { instr: '根据②，回答下面的问题。', instrEn: 'Using paragraph 2, answer the questions.',
+          questions: [
+            { id: 'u5t1q4', type: 'short', q: '4. 安娜和弟弟在家里怎么说话？', accept: ['中英文', '夹'], model: '中英文夹在一起说。' },
+            { id: 'u5t1q5', type: 'short', q: '5. 奶奶听不明白，她以为他们在做什么？', accept: ['暗号'], model: '以为他们在说暗号。' }
+          ] },
+        { instr: '根据③，从下面提供的词汇中选出合适的词填空。', instrEn: 'Using paragraph 3, fill each numbered gap with a word from the box.',
+          questions: [{ id: 'u5t1gap', type: 'gap',
+            bank: ['惭愧', '这才', '于是', '习惯', '常常', '骄傲', '已经', '而且'],
+            gaps: [{ n: 6, answer: '惭愧' }, { n: 7, answer: '这才' }, { n: 8, answer: '于是' }, { n: 9, answer: '习惯' }, { n: 10, answer: '常常' }] }] },
+        { instr: '根据④和⑤，选出最合适左边句子的结尾。', instrEn: 'Using paragraphs 4–5, choose the best ending for each sentence.',
+          questions: [{ id: 'u5t1match', type: 'match',
+            options: { A: '交流的工具。', B: '就会想起奶奶包的饺子。', C: '就好像丢掉了自己的一部分。', D: '中文一定会退步。', E: '每天说英文。' },
+            items: [
+              { n: 11, stem: '安娜说中文的时候……', answer: 'B' },
+              { n: 12, stem: '安娜觉得，如果把中文忘了……', answer: 'C' },
+              { n: 13, stem: '小雪在国际学校……', answer: 'E' }
+            ] }] },
+        { instr: '根据④，回答下面的问题。', instrEn: 'Using paragraph 4, answer the question.',
+          questions: [{ id: 'u5t1q14', type: 'short', q: '14. 安娜现在明白了，语言不只是什么？', accept: ['工具', '交流'], model: '交流的工具。' }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['一句也听不明白', 'could not understand a single sentence'], ['说错了也没关系', 'it does not matter if I get it wrong'], ['好像离家乡近了一点儿', 'as if I were a little closer to home']] }
+    },
+
+    // ---------------------------------------------------------------- Text 2
+    {
+      id: 'text2', kind: 'text', level: 'SL',
+      label: '课文二', labelEn: 'Text 2',
+      title: '和爷爷一起拍上海话视频',
+      textType: '采访 Interview',
+      meta: [['栏目', '校园人物'], ['采访对象', '高二学生 陈思远']],
+      paragraphs: [
+        '记者：思远，听说你在网上开了一个教上海话的频道，已经有两万多人关注了。你为什么想做这件事？\n思远：一开始是因为我爷爷。爷爷八十岁了，平时只说上海话。有一次他跟我说："再过几十年，可能就没人会说上海话了。"这句话让我很难过。',
+        '记者：你自己会说上海话吗？\n思远：小时候会。上学以后，学校里大家都说普通话，我就慢慢忘了，现在只能听懂，不太会说。所以拍视频也是我重新学习的过程。',
+        '记者：你的视频是怎么拍的？\n思远：每个视频三分钟左右。爷爷教一句日常用语，比如怎么问路、怎么在菜市场买菜，我在旁边跟着学，最后再加上字幕和普通话的解释。爷爷说错的时候，我们也不剪掉，观众说这样最真实。',
+        '记者：观众的反应怎么样？\n思远：比我想的好多了。很多在外地工作的上海人留言说，听到爷爷的声音就想家了。还有一些从外地搬来的"新上海人"告诉我，学了几句上海话以后，跟邻居的关系变好了。',
+        '记者：你觉得方言和普通话是什么关系？\n思远：普通话让全国的人能互相交流，这很重要。但是方言里有一个地方的历史和生活习惯。我希望大家不用二选一，两种都会说，才是最好的。'
+      ],
+      words: [
+        ['频道', 'píndào', 'channel'], ['关注', 'guānzhù', 'to follow (online)'], ['普通话', 'pǔtōnghuà', 'Mandarin, standard Chinese'],
+        ['过程', 'guòchéng', 'process'], ['日常用语', 'rìcháng yòngyǔ', 'everyday phrases'], ['菜市场', 'càishìchǎng', 'food market'],
+        ['字幕', 'zìmù', 'subtitles'], ['解释', 'jiěshì', 'explanation'], ['剪', 'jiǎn', 'to cut'],
+        ['真实', 'zhēnshí', 'real, genuine'], ['反应', 'fǎnyìng', 'reaction'], ['想家', 'xiǎngjiā', 'homesick'],
+        ['方言', 'fāngyán', 'dialect'], ['二选一', 'èr xuǎn yī', 'to choose one of two']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 'u5t2q1', type: 'short', q: '1. 思远的频道有多少人关注？', accept: ['两万', '20000', '2万'], model: '两万多人' },
+            { id: 'u5t2q2', type: 'short', q: '2. 爷爷的哪句话让思远很难过？', accept: ['没人会说'], model: '"再过几十年，可能就没人会说上海话了。"' },
+            { id: 'u5t2q3', type: 'short', q: '3. 思远为什么慢慢忘了上海话？', accept: ['普通话', '上学'], model: '上学以后，学校里大家都说普通话。' }
+          ] },
+        { instr: '根据③，回答下面的问题。', instrEn: 'Using paragraph 3, answer the questions.',
+          questions: [
+            { id: 'u5t2q4', type: 'short', q: '4. 每个视频大概多长？', accept: ['三分钟', '3分钟'], model: '三分钟左右' },
+            { id: 'u5t2q5', type: 'short', q: '5. 爷爷说错的时候，他们为什么不剪掉？', accept: ['真实'], model: '观众说这样最真实。' }
+          ] },
+        { instr: '根据④和⑤，填写下面的表格。', instrEn: 'Using paragraphs 4–5, complete the table.',
+          questions: [{ id: 'u5t2q6', type: 'table', rows: [
+            { label: '6. 在外地工作的上海人的反应', accept: ['想家'], model: '听到爷爷的声音就想家了。' },
+            { label: '7. "新上海人"学了上海话以后的变化', accept: ['邻居', '关系'], model: '跟邻居的关系变好了。' },
+            { label: '8. 思远对方言和普通话的希望', accept: ['两种都会', '不用二选一'], model: '不用二选一，两种都会说。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['这句话让我很难过', 'those words made me very sad'], ['比我想的好多了', 'much better than I expected'], ['不用二选一', 'there is no need to choose one over the other']] }
+    },
+
+    // ---------------------------------------------------------------- Text 3
+    {
+      id: 'text3', kind: 'text', level: 'SL',
+      label: '课文三', labelEn: 'Text 3',
+      title: '网络流行语对汉语利大于弊',
+      textType: '辩论 Debate speech',
+      meta: [['辩题', '网络流行语对汉语利大于弊'], ['发言人', '正方一辩 刘欣']],
+      paragraphs: [
+        '主席、评委、对方辩友、各位同学：大家好！今天我方的观点是：网络流行语对汉语利大于弊。',
+        '首先，语言本来就是在不断变化的。"沙发"、"幽默"这些词，过去也曾经是从外语来的新词。今天的网络流行语，也许就是明天词典里的正式词语。像"点赞"这样的词，已经被收进了词典，连新闻里也常常用。',
+        '其次，网络流行语往往简单、生动，能表达一些普通词语表达不了的感受。比如"躺平"，短短两个字，就说出了很多年轻人面对压力时的复杂心情。',
+        '第三，网络流行语让不同年龄的人有了新的交流话题。我的爸爸妈妈为了跟我聊天，专门去学了不少流行语，我们家的饭桌上因此多了很多笑声。',
+        '当然，我方也承认，在正式的写作中，应该少用流行语。但这不是流行语的错，而是使用场合的问题。所以，我方坚持认为：网络流行语对汉语利大于弊。谢谢！'
+      ],
+      words: [
+        ['辩题', 'biàntí', 'debate motion'], ['评委', 'píngwěi', 'judge'], ['流行语', 'liúxíngyǔ', 'buzzword, slang'],
+        ['利大于弊', 'lì dà yú bì', 'the pros outweigh the cons'], ['不断', 'búduàn', 'constantly'], ['幽默', 'yōumò', 'humour'],
+        ['曾经', 'céngjīng', 'once, at one time'], ['词典', 'cídiǎn', 'dictionary'], ['点赞', 'diǎnzàn', 'to "like" (a post)'],
+        ['生动', 'shēngdòng', 'vivid, lively'], ['躺平', 'tǎngpíng', 'to "lie flat", to opt out'], ['复杂', 'fùzá', 'complicated'],
+        ['话题', 'huàtí', 'topic'], ['场合', 'chǎnghé', 'occasion, setting']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 'u5t3q1', type: 'short', q: '1. 刘欣的观点是什么？', accept: ['利大于弊'], model: '网络流行语对汉语利大于弊。' },
+            { id: 'u5t3q2', type: 'short', q: '2. 刘欣举了哪两个过去也是新词的例子？', parts: [
+              { label: '(i)', accept: ['沙发', '幽默'], model: '沙发' },
+              { label: '(ii)', accept: ['沙发', '幽默'], model: '幽默' }
+            ] },
+            { id: 'u5t3q3', type: 'short', q: '3. 哪个流行语已经被收进了词典？', accept: ['点赞'], model: '点赞' }
+          ] },
+        { instr: '根据③和④，填写下面的表格。', instrEn: 'Using paragraphs 3–4, complete the table.',
+          questions: [{ id: 'u5t3q4', type: 'table', rows: [
+            { label: '4. 网络流行语的特点', accept: ['简单', '生动'], model: '简单、生动' },
+            { label: '5. "躺平"说出了什么', accept: ['复杂', '心情', '压力'], model: '很多年轻人面对压力时的复杂心情' },
+            { label: '6. 刘欣的父母为什么学流行语', accept: ['聊天'], model: '为了跟她聊天' }
+          ] }] },
+        { instr: '根据⑤，回答下面的问题。', instrEn: 'Using paragraph 5, answer the questions.',
+          questions: [
+            { id: 'u5t3q7', type: 'short', q: '7. 刘欣承认什么？', accept: ['正式', '少用'], model: '在正式的写作中，应该少用流行语。' },
+            { id: 'u5t3q8', type: 'short', q: '8. 文中哪个词的意思是"在什么时间、什么地方、什么情况下"？', accept: ['场合'], model: '场合' }
+          ] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['也许就是明天词典里的正式词语', 'may be tomorrow\'s dictionary words'], ['短短两个字', 'in just two characters'], ['这不是流行语的错，而是使用场合的问题', 'it is not the buzzwords\' fault, but a question of where they are used']] }
+    },
+
+    // ---------------------------------------------------------------- New characters
+    { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
+  ]
+}
