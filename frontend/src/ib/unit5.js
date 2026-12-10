@@ -301,6 +301,104 @@ export const UNIT5 = {
       ]
     },
 
+    // ---------------------------------------------------------------- Exam reading SL
+    {
+      id: 'read-sl', kind: 'exam', level: 'SL',
+      label: '阅读', labelEn: 'Reading (SL)',
+      title: '一家"安静"的咖啡馆',
+      textType: '新闻报道 News report',
+      lines: [
+        '在城市东边的一条小街上，有一家特别安静的咖啡馆。店里的六名',
+        '员工都是聋人。顾客点咖啡不用说话，只要指一指菜单上的图片，',
+        '或者用店里教的简单手语就可以了。',
+        '咖啡馆的老板林女士有一个听障的女儿。她发现，很多聋人大学毕',
+        '业以后很难找到工作，不是因为能力不够，而是因为别人不懂得怎',
+        '样跟他们交流。三年前，她决定开一家咖啡馆，专门请聋人员工。',
+        '每张桌子上都放着一张卡片，上面画着"你好"、"谢谢"、"好喝"',
+        '等十个常用手语。不少顾客第一次来的时候有点儿紧张，但离开的',
+        '时候，都会用刚学会的手语对店员说"谢谢"。',
+        '店里的咖啡师小杨说，以前他觉得自己和世界之间隔着一堵墙，现',
+        '在每天都有陌生人主动学他的语言。"手语也是一种语言，"他用手',
+        '语告诉记者，"它有自己的语法，也有自己的方言。"现在，咖啡馆',
+        '每个月还会开一次免费的手语课，每次的名额很快就满了。'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 'u5rsq1', type: 'short', q: '1. 咖啡馆里有多少名员工？', accept: ['六', '6'], model: '六名' },
+            { id: 'u5rsq2', type: 'short', q: '2. 顾客怎么点咖啡？写出一种方法。', accept: ['图片', '指', '手语'], model: '指一指菜单上的图片 / 用简单的手语' },
+            { id: 'u5rsq3', type: 'short', q: '3. 第2行中哪个词指"听不见声音的人"？', accept: ['聋人'], model: '聋人' }
+          ] },
+        { instr: '根据第4–6行，回答下面的问题。', instrEn: 'Using lines 4–6, answer the questions.',
+          questions: [
+            { id: 'u5rsq4', type: 'table', rows: [
+              { label: '4. 林女士家里谁听不见', accept: ['女儿'], model: '她的女儿' },
+              { label: '5. 很多聋人找不到工作的真正原因', accept: ['交流', '不懂得'], model: '别人不懂得怎样跟他们交流。' }
+            ] },
+            { id: 'u5rsq6', type: 'short', q: '6. 林女士是什么时候开咖啡馆的？', accept: ['三年前', '3年前'], model: '三年前' }
+          ] },
+        { instr: '根据第7–13行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 7–13: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 'u5rstf', type: 'tf', items: [
+            { n: 7, stem: '桌上的卡片画着二十个常用手语。', answer: false, accept: ['十个'], model: '上面画着"你好"、"谢谢"、"好喝"等十个常用手语。' },
+            { n: 8, stem: '很多顾客离开的时候会用手语说"谢谢"。', answer: true, accept: ['谢谢', '刚学会'], model: '离开的时候，都会用刚学会的手语对店员说"谢谢"。' },
+            { n: 9, stem: '小杨认为手语没有自己的语法。', answer: false, accept: ['有自己的语法'], model: '它有自己的语法，也有自己的方言。' },
+            { n: 10, stem: '咖啡馆的手语课要交钱。', answer: false, accept: ['免费'], model: '咖啡馆每个月还会开一次免费的手语课。' }
+          ] }] }
+      ]
+    },
+
+    // ---------------------------------------------------------------- Exam reading HL
+    {
+      id: 'read-hl', kind: 'exam', level: 'HL',
+      label: '阅读', labelEn: 'Reading (HL)',
+      title: '当一种语言消失的时候',
+      textType: '专栏 Column',
+      lines: [
+        '据估计，今天世界上大约有七千种语言。然而，语言学家担心，到',
+        '本世纪末，其中将近一半可能会消失。平均每隔几个星期，就有一',
+        '种语言的最后一个说话人离开人世，那种语言也就跟着沉默了。',
+        '有人会问：少几种语言，不是让交流更方便吗？问题在于，语言不',
+        '只是交流的工具，也是一个民族认识世界的方式。有的语言里，表示',
+        '亲戚的词分得特别细；有的语言几乎不说"左"和"右"，而是用"东',
+        '南西北"来说方向。一种语言消失了，这些知识也会跟着消失。',
+        '语言为什么会消失？最主要的原因，是年轻一代不再使用它。为了',
+        '上学、找工作，很多父母宁愿孩子只学"有用"的大语言。久而久之，',
+        '祖辈的语言只在老人之间流传，最后被彻底遗忘。',
+        '好在，越来越多的人开始行动。有人用录音和视频记录老人讲的',
+        '故事，有人为只有口语的语言编写课本，还有一些年轻人在社交',
+        '媒体上用祖辈的语言唱歌、写诗，让它重新"酷"了起来。',
+        '保护一种语言，并不需要每个人都成为语言学家。也许，只要从回',
+        '家多跟爷爷奶奶说几句家乡话开始。'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 'u5rhq1', type: 'short', q: '1. 今天世界上大约有多少种语言？', accept: ['七千', '7000'], model: '大约七千种' },
+            { id: 'u5rhq2', type: 'short', q: '2. 语言学家担心什么？', accept: ['一半', '消失'], model: '到本世纪末，将近一半的语言可能会消失。' },
+            { id: 'u5rhq3', type: 'short', q: '3. 第3行"那种语言也就跟着沉默了"是什么意思？', accept: ['没有人说', '消失', '没人说'], model: '再也没有人说那种语言了，它消失了。' }
+          ] },
+        { instr: '根据第4–7行，回答下面的问题。', instrEn: 'Using lines 4–7, answer the questions.',
+          questions: [
+            { id: 'u5rhq4', type: 'short', q: '4. 作者认为，语言除了是交流的工具，还是什么？', accept: ['认识世界的方式', '认识世界'], model: '一个民族认识世界的方式。' },
+            { id: 'u5rhq5', type: 'table', rows: [
+              { label: '5. 有的语言里分得特别细的词', accept: ['亲戚'], model: '表示亲戚的词' },
+              { label: '6. 有的语言用什么来说方向', accept: ['东南西北', '东', '西'], model: '"东南西北"' }
+            ] }
+          ] },
+        { instr: '根据第8–10行，回答下面的问题。', instrEn: 'Using lines 8–10, answer the questions.',
+          questions: [
+            { id: 'u5rhq7', type: 'short', q: '7. 语言消失最主要的原因是什么？', accept: ['不再使用', '年轻一代'], model: '年轻一代不再使用它。' },
+            { id: 'u5rhq8', type: 'short', q: '8. 第10行中哪个词的意思是"完完全全地"？', accept: ['彻底'], model: '彻底' }
+          ] },
+        { instr: '根据第11–15行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 11–15: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 'u5rhtf', type: 'tf', items: [
+            { n: 9, stem: '有人为只有口语的语言编写课本。', answer: true, accept: ['编写课本'], model: '有人为只有口语的语言编写课本。' },
+            { n: 10, stem: '作者认为，保护语言需要每个人都成为语言学家。', answer: false, accept: ['并不需要'], model: '保护一种语言，并不需要每个人都成为语言学家。' },
+            { n: 11, stem: '有些年轻人在社交媒体上用祖辈的语言唱歌。', answer: true, accept: ['唱歌', '社交媒体'], model: '一些年轻人在社交媒体上用祖辈的语言唱歌、写诗。' }
+          ] }] }
+      ]
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
