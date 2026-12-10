@@ -1,0 +1,167 @@
+// IB Chinese B — Theme 2 Experiences, Unit 1 休闲活动 Leisure Activities.
+// Same structure, section order, question formats and word counts as the Theme 1 units (the iChinese 3
+// coursebook formula). All passages, scripts and questions are original to Mandalink.
+// Question types are documented at the top of unit1.js; TEXT_TYPES (the writing format guides) live there too.
+
+export const T2UNIT1 = {
+  id: 't2u1',
+  themeNo: 2,
+  themeZh: '体验',
+  themeEn: 'Experiences',
+  no: 1,
+  zh: '休闲活动',
+  en: 'Leisure Activities',
+  intro: '学习和工作以外的时间，我们怎么过？本单元通过露营、剪纸、兴趣班、剧本杀和"无聊"等话题，探讨休闲活动对我们生活的意义。',
+  sections: [
+    // ---------------------------------------------------------------- Text 1
+    {
+      id: 'text1', kind: 'text', level: 'SL',
+      label: '课文一', labelEn: 'Text 1',
+      title: '第一次露营',
+      textType: '日记 Diary',
+      meta: [['日期', '5月3日 星期六'], ['天气', '晴'], ['作者', '刘一鸣']],
+      paragraphs: [
+        '今天是我第一次露营！早上七点，爸爸开车带着我们一家四口出发，两个小时以后，就到了山脚下的一个露营地。那里有一条小河，四周都是高高的松树，空气特别新鲜。',
+        '一到营地，爸爸就开始搭帐篷。说明书上写着"十五分钟就能搭好"，可是我们一家人忙了一个多小时，帐篷还是歪的。旁边的一位叔叔看不下去了，走过来帮我们，五分钟就弄好了。妹妹在旁边笑得直不起腰。',
+        '下午，我们沿着小河散步。妹妹{{6}}停了下来，指着一棵树小声说："快看，松鼠！"那只小松鼠一点儿也不怕人，{{7}}跑到离我们两米远的地方吃松果。我想用手机拍下来，{{8}}这里信号不好，手机也快没电了。{{9}}，我只好放下手机，静静地看着它。说也奇怪，那几分钟我看得特别{{10}}，比拍照片有意思多了。',
+        '晚上，我们在帐篷外面生了一堆火，一边烤红薯，一边聊天。平时在家，爸爸总是在看工作邮件，妈妈在刷手机，我和妹妹各玩各的。今天晚上，大家却聊了两个多小时：爸爸讲了他小时候在乡下抓鱼的故事，妈妈教我们认星座。',
+        '现在，我躺在帐篷里写日记，外面只有河水的声音和虫子的叫声。虽然腿很酸，脸也被晒红了，但我觉得这是今年最开心的一天。下个月，我还想再来！'
+      ],
+      words: [
+        ['露营', 'lùyíng', 'to camp, camping'], ['营地', 'yíngdì', 'campsite'], ['松树', 'sōngshù', 'pine tree'],
+        ['新鲜', 'xīnxiān', 'fresh'], ['搭帐篷', 'dā zhàngpeng', 'to put up a tent'], ['说明书', 'shuōmíngshū', 'instructions'],
+        ['歪', 'wāi', 'crooked'], ['直不起腰', 'zhí bu qǐ yāo', 'to double up (with laughter)'], ['松鼠', 'sōngshǔ', 'squirrel'],
+        ['信号', 'xìnhào', 'signal'], ['仔细', 'zǐxì', 'carefully, closely'], ['烤', 'kǎo', 'to roast'],
+        ['红薯', 'hóngshǔ', 'sweet potato'], ['星座', 'xīngzuò', 'constellation'], ['酸', 'suān', 'aching, sore'],
+        ['晒', 'shài', 'to be in the sun, to get sunburnt']
+      ],
+      groups: [
+        { instr: '根据①，填写下面的表格。', instrEn: 'Using paragraph 1 and the diary heading, complete the table.',
+          questions: [{ id: 't2u1t1q1', type: 'table', rows: [
+            { label: '1. 露营那天的天气', accept: ['晴'], model: '晴' },
+            { label: '2. 一共有几个人去露营', accept: ['四', '4'], model: '四个人（一家四口）' },
+            { label: '3. 营地附近有什么（写出一样）', accept: ['小河', '河', '松树'], model: '一条小河 / 高高的松树' }
+          ] }] },
+        { instr: '根据②，回答下面的问题。', instrEn: 'Using paragraph 2, answer the questions.',
+          questions: [
+            { id: 't2u1t1q4', type: 'short', q: '4. 一鸣一家人搭帐篷花了多长时间？结果怎么样？', accept: ['一个多小时', '歪'], model: '忙了一个多小时，帐篷还是歪的。' },
+            { id: 't2u1t1q5', type: 'short', q: '5. 最后是谁帮他们把帐篷搭好的？', accept: ['叔叔'], model: '旁边的一位叔叔。' }
+          ] },
+        { instr: '根据③，从下面提供的词汇中选出合适的词填空。', instrEn: 'Using paragraph 3, fill each numbered gap with a word from the box.',
+          questions: [{ id: 't2u1t1gap', type: 'gap',
+            bank: ['突然', '竟然', '可是', '于是', '仔细', '已经', '而且', '马虎'],
+            gaps: [{ n: 6, answer: '突然' }, { n: 7, answer: '竟然' }, { n: 8, answer: '可是' }, { n: 9, answer: '于是' }, { n: 10, answer: '仔细' }] }] },
+        { instr: '根据④和⑤，选出最合适左边句子的结尾。', instrEn: 'Using paragraphs 4–5, choose the best ending for each sentence.',
+          questions: [{ id: 't2u1t1match', type: 'match',
+            options: { A: '爸爸总是在看工作邮件。', B: '大家聊了两个多小时。', C: '只有河水的声音和虫子的叫声。', D: '妈妈教大家抓鱼。', E: '他们在帐篷里看电视。' },
+            items: [
+              { n: 11, stem: '平时在家，……', answer: 'A' },
+              { n: 12, stem: '露营的那天晚上，……', answer: 'B' },
+              { n: 13, stem: '一鸣写日记的时候，外面……', answer: 'C' }
+            ] }] },
+        { instr: '根据⑤，回答下面的问题。', instrEn: 'Using paragraph 5, answer the question.',
+          questions: [{ id: 't2u1t1q14', type: 'short', q: '14. 一鸣身体上有什么不舒服？写出一点。', accept: ['腿', '酸', '晒红'], model: '腿很酸 / 脸被晒红了' }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['看不下去了', 'could not bear to watch any longer'], ['笑得直不起腰', 'laughed so hard she doubled up'], ['比拍照片有意思多了', 'much more interesting than taking photos']] }
+    },
+
+    // ---------------------------------------------------------------- Text 2
+    {
+      id: 'text2', kind: 'text', level: 'SL',
+      label: '课文二', labelEn: 'Text 2',
+      title: '剪纸女孩的小摊',
+      textType: '采访 Interview',
+      meta: [['栏目', '校园人物'], ['采访对象', '高一学生 赵欣怡']],
+      paragraphs: [
+        '记者：欣怡，听说你的剪纸作品在学校的周末市集上很受欢迎。你是什么时候开始学剪纸的？\n欣怡：我八岁的时候，外婆教我的。外婆是村里有名的剪纸高手，过年的时候，家家户户都来找她剪窗花。我小时候觉得好玩，就跟着学了。',
+        '记者：剪纸难不难？\n欣怡：入门不难，一把剪刀、一张红纸就够了。但是要剪得好非常难。一幅复杂的作品，比如一条龙，我要剪三四个小时，中间只要剪错一刀，就得从头再来。所以我觉得，剪纸最能锻炼人的耐心。',
+        '记者：你为什么想在市集上卖自己的作品？\n欣怡：一开始不是为了赚钱。去年我发现，班上很多同学连"窗花"是什么都不知道，我觉得很可惜，就想让更多人看到剪纸。我的作品都很小，做成书签和贺卡，一个只卖五块钱。',
+        '记者：现在卖得怎么样？\n欣怡：比想象的好。每次市集，我带去的五十个书签差不多都能卖完。还有同学请我教他们，所以我每周三放学后在美术室开了一个小课，现在已经有十几个学生了。卖书签赚的钱，我都用来买纸和剪刀，给大家免费用。',
+        '记者：剪纸对你来说意味着什么？\n欣怡：它是我最喜欢的放松方式。学习压力大的时候，我拿起剪刀，脑子里就只剩下手上的纸，什么烦恼都忘了。而且，每次剪纸，我都会想起外婆。'
+      ],
+      words: [
+        ['剪纸', 'jiǎnzhǐ', 'paper-cutting'], ['市集', 'shìjí', 'market, fair'], ['受欢迎', 'shòu huānyíng', 'popular'],
+        ['高手', 'gāoshǒu', 'expert, master'], ['家家户户', 'jiājiā hùhù', 'every household'], ['窗花', 'chuānghuā', 'paper-cut window decoration'],
+        ['入门', 'rùmén', 'to get started'], ['剪刀', 'jiǎndāo', 'scissors'], ['幅', 'fú', '(measure word for pictures)'],
+        ['锻炼', 'duànliàn', 'to build up, to train'], ['可惜', 'kěxī', 'a pity'], ['书签', 'shūqiān', 'bookmark'],
+        ['贺卡', 'hèkǎ', 'greeting card'], ['美术室', 'měishùshì', 'art room'], ['放松', 'fàngsōng', 'to relax'],
+        ['意味着', 'yìwèizhe', 'to mean']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't2u1t2q1', type: 'short', q: '1. 是谁教欣怡剪纸的？', accept: ['外婆'], model: '她的外婆。' },
+            { id: 't2u1t2q2', type: 'short', q: '2. 过年的时候，村里的人为什么来找外婆？', accept: ['窗花'], model: '请她剪窗花。' },
+            { id: 't2u1t2q3', type: 'short', q: '3. 剪一条龙要多长时间？', accept: ['三四个小时', '三四'], model: '三四个小时。' },
+            { id: 't2u1t2q4', type: 'short', q: '4. 欣怡认为剪纸最能锻炼什么？', accept: ['耐心'], model: '耐心' }
+          ] },
+        { instr: '根据③，回答下面的问题。', instrEn: 'Using paragraph 3, answer the questions.',
+          questions: [
+            { id: 't2u1t2q5', type: 'short', q: '5. 欣怡为什么想在市集上卖作品？', accept: ['不知道', '窗花', '更多人'], model: '很多同学连窗花是什么都不知道，她想让更多人看到剪纸。' },
+            { id: 't2u1t2q6', type: 'short', q: '6. 她的作品一个卖多少钱？', accept: ['五块', '5块', '五元'], model: '五块钱' }
+          ] },
+        { instr: '根据④和⑤，填写下面的表格。', instrEn: 'Using paragraphs 4–5, complete the table.',
+          questions: [{ id: 't2u1t2q7', type: 'table', rows: [
+            { label: '7. 每次市集差不多能卖出多少个书签', accept: ['五十', '50'], model: '五十个' },
+            { label: '8. 卖书签的钱用来做什么', accept: ['纸', '剪刀'], model: '买纸和剪刀，给大家免费用' },
+            { label: '9. 压力大的时候，欣怡怎么做', accept: ['剪刀', '剪纸'], model: '拿起剪刀剪纸' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['只要剪错一刀，就得从头再来', 'one wrong cut and you have to start again'], ['比想象的好', 'better than I imagined'], ['什么烦恼都忘了', 'I forget all my worries']] }
+    },
+
+    // ---------------------------------------------------------------- Text 3
+    {
+      id: 'text3', kind: 'text', level: 'SL',
+      label: '课文三', labelEn: 'Text 3',
+      title: '阳光社区"周末快乐营"',
+      textType: '传单 Leaflet',
+      meta: [['主办', '阳光社区服务中心'], ['对象', '8–15岁的孩子']],
+      paragraphs: [
+        '你的周末是不是只有作业和手机？想不想认识新朋友、学一样新本领？阳光社区服务中心"周末快乐营"第三期现在开始报名啦！',
+        '活动时间：九月七日至十一月三十日，每个星期六上午九点到十二点。\n活动地点：社区服务中心二楼（地铁3号线公园站A出口，步行五分钟）。',
+        '活动内容：\n一、厨房小当家：学做包子、饺子和水果沙拉，做好的东西可以带回家给家人尝尝。\n二、自然小侦探：跟着志愿者老师去附近的公园认植物、观察昆虫。\n三、旧物大变身：用旧报纸、塑料瓶做玩具和花盆。',
+        '报名须知：每期只招二十名学员，先到先得。费用三百元（包括材料费和点心），社区居民可以享受八折优惠。报名时请带上孩子的近照一张。',
+        '联系方式：电话 6688 1234（王老师），或者扫描下面的二维码报名。名额有限，快来加入我们吧！'
+      ],
+      words: [
+        ['本领', 'běnlǐng', 'skill, ability'], ['报名', 'bàomíng', 'to sign up'], ['至', 'zhì', 'to, until'],
+        ['步行', 'bùxíng', 'to go on foot'], ['小当家', 'xiǎo dāngjiā', 'little head chef (lit. little one in charge)'], ['尝', 'cháng', 'to taste'],
+        ['侦探', 'zhēntàn', 'detective'], ['观察', 'guānchá', 'to observe'], ['昆虫', 'kūnchóng', 'insect'],
+        ['塑料瓶', 'sùliàopíng', 'plastic bottle'], ['须知', 'xūzhī', 'notes, things to know'], ['学员', 'xuéyuán', 'participant, student'],
+        ['先到先得', 'xiān dào xiān dé', 'first come, first served'], ['居民', 'jūmín', 'resident'], ['优惠', 'yōuhuì', 'discount'],
+        ['名额', 'míng\'é', 'number of places']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't2u1t3q1', type: 'short', q: '1. "周末快乐营"适合多大的孩子？', accept: ['8', '八', '15', '十五'], model: '8–15岁的孩子' },
+            { id: 't2u1t3q2', type: 'short', q: '2. 每次活动有多长时间？', accept: ['三个小时', '3个小时', '九点到十二点'], model: '三个小时（上午九点到十二点）' },
+            { id: 't2u1t3q3', type: 'short', q: '3. 从地铁站走到活动地点要多长时间？', accept: ['五分钟', '5分钟'], model: '五分钟' }
+          ] },
+        { instr: '根据③，填写下面的表格。', instrEn: 'Using paragraph 3, complete the table.',
+          questions: [{ id: 't2u1t3q4', type: 'table', rows: [
+            { label: '4. "厨房小当家"学做什么（写出一样）', accept: ['包子', '饺子', '沙拉'], model: '包子 / 饺子 / 水果沙拉' },
+            { label: '5. "自然小侦探"去哪里', accept: ['公园'], model: '附近的公园' },
+            { label: '6. "旧物大变身"用什么做东西（写出一样）', accept: ['报纸', '塑料瓶'], model: '旧报纸 / 塑料瓶' }
+          ] }] },
+        { instr: '根据④和⑤，回答下面的问题。', instrEn: 'Using paragraphs 4–5, answer the questions.',
+          questions: [
+            { id: 't2u1t3q7', type: 'short', q: '7. 每期招多少名学员？', accept: ['二十', '20'], model: '二十名' },
+            { id: 't2u1t3q8', type: 'short', q: '8. 社区居民报名要交多少钱？', accept: ['二百四', '240', '两百四'], model: '二百四十元（三百元打八折）' },
+            { id: 't2u1t3q9', type: 'short', q: '9. 文中哪个成语的意思是"谁先来，谁就能得到"？', accept: ['先到先得'], model: '先到先得' }
+          ] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['学一样新本领', 'learn a new skill'], ['做好的东西可以带回家给家人尝尝', 'take what you make home for your family to taste'], ['名额有限', 'places are limited']] }
+    },
+
+    // ---------------------------------------------------------------- New characters
+    { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
+  ]
+}
