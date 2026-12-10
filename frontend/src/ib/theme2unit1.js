@@ -314,6 +314,110 @@ export const T2UNIT1 = {
       ]
     },
 
+    // ---------------------------------------------------------------- Exam reading SL
+    {
+      id: 'read-sl', kind: 'exam', level: 'SL',
+      label: '阅读', labelEn: 'Reading (SL)',
+      title: '博物馆开"夜场"了',
+      textType: '新闻报道 News report',
+      lines: [
+        '从这个月开始，市博物馆每个星期五晚上都会延长开放时间，从原',
+        '来的下午五点关门改为晚上九点。这是博物馆建馆六十年来第一次',
+        '开设"夜场"。',
+        '馆长介绍，开设夜场主要是因为很多上班族和学生白天没有时间。',
+        '"以前常有人在留言本上写：\'我也想来，可是我下班的时候，你们',
+        '已经关门了。\'"去年的调查显示，近七成市民希望博物馆晚上开放。',
+        '夜场不只是延长时间，还准备了许多特别的活动。晚上七点，讲解',
+        '员会带着游客打着手电筒参观"古代的夜晚"展厅；八点，大厅里',
+        '有民乐演奏。孩子们还可以参加"文物拼图"游戏，完成以后能得',
+        '到一枚纪念章。',
+        '第一个夜场就吸引了三千多名观众。在银行工作的刘女士说："下',
+        '班以后带孩子来逛博物馆，比在家看电视有意思多了。"不过，也有',
+        '观众提出，夜场人太多，希望以后能网上预约，控制人数。'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 't2u1rsq1', type: 'short', q: '1. 博物馆的夜场在星期几？', accept: ['星期五', '周五'], model: '星期五晚上' },
+            { id: 't2u1rsq2', type: 'short', q: '2. 以前博物馆几点关门？', accept: ['五点', '5点'], model: '下午五点' },
+            { id: 't2u1rsq3', type: 'short', q: '3. 博物馆建馆多少年了？', accept: ['六十', '60'], model: '六十年' }
+          ] },
+        { instr: '根据第4–6行，回答下面的问题。', instrEn: 'Using lines 4–6, answer the questions.',
+          questions: [
+            { id: 't2u1rsq4', type: 'table', rows: [
+              { label: '4. 开设夜场的主要原因', accept: ['白天没有时间', '上班族'], model: '很多上班族和学生白天没有时间。' },
+              { label: '5. 希望博物馆晚上开放的市民有多少', accept: ['七成', '70'], model: '近七成' }
+            ] },
+            { id: 't2u1rsq6', type: 'short', q: '6. 第4行"上班族"指的是什么人？', accept: ['上班', '工作'], model: '有工作、每天要上班的人。' }
+          ] },
+        { instr: '根据第7–13行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 7–13: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 't2u1rstf', type: 'tf', items: [
+            { n: 7, stem: '讲解员晚上八点带游客参观"古代的夜晚"展厅。', answer: false, accept: ['七点'], model: '晚上七点，讲解员会带着游客参观"古代的夜晚"展厅。' },
+            { n: 8, stem: '孩子完成"文物拼图"游戏以后，可以得到一枚纪念章。', answer: true, accept: ['纪念章'], model: '完成以后能得到一枚纪念章。' },
+            { n: 9, stem: '第一个夜场来了不到一千人。', answer: false, accept: ['三千'], model: '第一个夜场就吸引了三千多名观众。' },
+            { n: 10, stem: '有观众希望以后能在网上预约。', answer: true, accept: ['网上预约'], model: '希望以后能网上预约，控制人数。' }
+          ] }] }
+      ]
+    },
+
+    // ---------------------------------------------------------------- Exam reading HL
+    {
+      id: 'read-hl', kind: 'exam', level: 'HL',
+      label: '阅读', labelEn: 'Reading (HL)',
+      title: '休闲也"内卷"了吗？',
+      textType: '专栏 Column',
+      lines: [
+        '周末早上六点，十四岁的小雨已经坐在了画室里。她喜欢画画，可',
+        '是现在，她画画的目的只有一个：明年的美术考级。"考过了，升',
+        '学的时候能加分。"妈妈说。小雨却说："我已经不记得上次为了开',
+        '心而画画是什么时候了。"',
+        '这样的故事并不少见。钢琴要考级，游泳要拿证书，就连跑步，也',
+        '要在手机软件上跟朋友比一比谁跑得更远。休闲活动本来是为了放',
+        '松，现在却好像成了另一场比赛。有人把这种现象叫做"休闲内卷"。',
+        '为什么会这样？一个原因是，很多家长担心孩子"输在起跑线上"，',
+        '希望每一项爱好都能变成看得见的成绩。另一个原因是社交媒体：',
+        '我们习惯了把生活的每一个瞬间拍下来、发出去，等着别人点赞，',
+        '连休息都要"休息得比别人好"。',
+        '当然，有目标并不是坏事。考级能让人坚持下去，比赛能让人进步。',
+        '问题在于，当结果变得比过程更重要的时候，爱好就失去了它最珍',
+        '贵的东西——那种纯粹的快乐。',
+        '或许，我们可以试着给自己留一项"没有用"的爱好：不考级，不',
+        '打卡，不发朋友圈，只是因为喜欢。毕竟，休闲的意义不在于证明',
+        '什么，而在于让我们重新找回自己。'
+      ],
+      groups: [
+        { instr: '根据第1–4行，回答下面的问题。', instrEn: 'Using lines 1–4, answer the questions.',
+          questions: [
+            { id: 't2u1rhq1', type: 'short', q: '1. 现在小雨画画的目的是什么？', accept: ['考级'], model: '明年的美术考级。' },
+            { id: 't2u1rhq2', type: 'short', q: '2. 妈妈认为考过了有什么好处？', accept: ['加分'], model: '升学的时候能加分。' },
+            { id: 't2u1rhq3', type: 'short', q: '3. 小雨说她已经不记得什么了？', accept: ['开心'], model: '上次为了开心而画画是什么时候。' }
+          ] },
+        { instr: '根据第5–7行，回答下面的问题。', instrEn: 'Using lines 5–7, answer the questions.',
+          questions: [
+            { id: 't2u1rhq4', type: 'short', q: '4. 文中举了哪些"休闲内卷"的例子？写出两个。', parts: [
+              { label: '(i)', accept: ['钢琴', '游泳', '跑步'], model: '钢琴要考级' },
+              { label: '(ii)', accept: ['钢琴', '游泳', '跑步'], model: '游泳要拿证书 / 跑步也要在软件上比' }
+            ] },
+            { id: 't2u1rhq5', type: 'short', q: '5. 休闲活动本来是为了什么？', accept: ['放松'], model: '为了放松。' }
+          ] },
+        { instr: '根据第8–11行，填写下面的表格。', instrEn: 'Using lines 8–11, complete the table.',
+          questions: [{ id: 't2u1rhq6', type: 'table', rows: [
+            { label: '6. "休闲内卷"的第一个原因', accept: ['起跑线', '家长', '成绩'], model: '家长担心孩子"输在起跑线上"，希望爱好变成看得见的成绩。' },
+            { label: '7. "休闲内卷"的第二个原因', accept: ['社交媒体', '点赞'], model: '社交媒体：大家习惯把生活发出去，等着别人点赞。' }
+          ] }] },
+        { instr: '根据第12–17行，回答下面的问题。', instrEn: 'Using lines 12–17, answer the questions.',
+          questions: [
+            { id: 't2u1rhq8', type: 'short', q: '8. 作者认为有目标有什么好处？写出一点。', accept: ['坚持', '进步'], model: '考级能让人坚持下去 / 比赛能让人进步' },
+            { id: 't2u1rhq9', type: 'short', q: '9. 当结果比过程更重要的时候，爱好会失去什么？', accept: ['快乐'], model: '那种纯粹的快乐。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 't2u1rhtf', type: 'tf', items: [
+            { n: 10, stem: '作者认为，有目标是一件坏事。', answer: false, accept: ['并不是坏事'], model: '有目标并不是坏事。' },
+            { n: 11, stem: '作者建议给自己留一项"没有用"的爱好。', answer: true, accept: ['没有用'], model: '我们可以试着给自己留一项"没有用"的爱好。' }
+          ] }] }
+      ]
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
