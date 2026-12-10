@@ -15,7 +15,7 @@ Mandalink teaches Chinese through its **214 Kangxi radicals**, the small compone
 - **Pronunciation:** Mandarin audio through the browser's speech synthesis.
 - **AI Help:** a radical tutor backed by the Groq API.
 - **Worksheets:** search radicals, pick a set, choose how many practice boxes per character, and print a writing worksheet.
-- **IB Chinese:** a course section following the IB B course's two themes and ten units (*Identities* and *Experiences*). Unit 1, 生活方式 *Lifestyle*, is built so far, with progress saved in the browser.
+- **IB Chinese:** a course section following the IB B course's two themes and ten units (*Identities* and *Experiences*). Units 1 to 4 of *Identities* are built so far (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values* and 次文化 *Subcultures*), with progress saved in the browser.
 
 **Community and progress**
 - Accounts with email/password or Google Sign-In, forgot-username and password-reset flows.
