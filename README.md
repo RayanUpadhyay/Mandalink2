@@ -23,7 +23,7 @@ Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radic
   - SL and HL writing prompts with a character counter, a format checklist for each text type, and drafts saved in the browser (copy or download them);
   - the unit's new characters, each with its radical, structure, stroke-order animation and tracing practice.
 
-  Built so far: all five units of *Identities* (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures*, 语言与身份认同 *Language and Identity*). Progress is saved in the browser, and you can filter a unit to SL or HL.
+  Built so far: all five units of *Identities* (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures*, 语言与身份认同 *Language and Identity*) and the first unit of *Experiences* (休闲活动 *Leisure Activities*). Progress is saved in the browser, and you can filter a unit to SL or HL.
 
 **Community and progress**
 - Accounts with email/password or Google Sign-In, forgot-username and password-reset flows.
