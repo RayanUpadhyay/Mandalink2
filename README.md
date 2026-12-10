@@ -2,20 +2,28 @@
 
 **Learn the building blocks of Mandarin.** Live at **[mandalink.org](https://mandalink.org)**.
 
-Mandalink teaches Chinese through its **214 Kangxi radicals**, the small components that keep appearing inside characters. Once you can spot them, unfamiliar characters stop looking like random strokes and start giving you clues. The app wraps that idea in flashcards, quizzes, timed challenges, stroke-order practice, an AI tutor, and enough XP, badges and leaderboards to keep you coming back.
+Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radicals**: the small components that keep appearing inside other characters. Once you can spot them, unfamiliar characters stop looking like random strokes and start giving you clues. From there it works up through the most common characters in four tiers. The app wraps that in flashcards, quizzes, timed challenges, stroke-order practice, printable worksheets, an AI tutor, a full IB Chinese B course, and enough XP, badges and leaderboards to keep you coming back. It runs in the browser, installs on a phone's home screen, and has an Android app.
 
 > **Mandalink2 is a complete rewrite.** The first version, a single-file Python/Streamlit app, lives at **[MyChineseApp](https://github.com/RayanUpadhyay/MyChineseApp)**. It hit the limits of Streamlit (whole-script reruns on every click, no real URLs, styling through injected HTML, no API), so Mandalink was rebuilt from the ground up as a React frontend talking to a Spring Boot REST API.
 
 ## Features
 
 **Learning**
-- **Radicals:** browse and search all 214 radicals with pinyin and meaning, plus a radical of the day.
-- **Flashcards**, **Quiz** and **Timed** challenge modes.
+- **5,000 characters in four tiers:** Tier 1 is the 214 Kangxi radicals, Tier 2 the next 520 most common characters (215–734), Tier 3 common characters (735–1,784) and Tier 4 advanced ones (1,785–5,000). Browse and search them with pinyin and meaning, filtered by tier.
+- **Character of the day** on the home page, with audio.
+- **Flashcards** (filtered by tier), **Quiz** and **Timed** challenge modes.
 - **Stroke order:** animated, interactive stroke practice powered by [Hanzi Writer](https://hanziwriter.org/).
 - **Pronunciation:** Mandarin audio through the browser's speech synthesis.
 - **AI Help:** a radical tutor backed by the Groq API.
-- **Worksheets:** search radicals, pick a set, choose how many practice boxes per character, and print a writing worksheet.
-- **IB Chinese:** a course section following the IB B course's two themes and ten units (*Identities* and *Experiences*). All five units of *Identities* are built (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures* and 语言与身份认同 *Language and Identity*), with progress saved in the browser.
+- **Worksheets:** search or pick characters, choose how many practice boxes per character, and print a writing worksheet.
+- **IB Chinese B course** (`/ib`), following the course's two themes and ten units (*Identities* and *Experiences*). All passages, recordings and questions are original. Each unit has:
+  - three SL reading texts and an HL text in different text types (letters, blogs, interviews, speeches, essays…), each with a word list, exam-style questions that check your answers (short answers, tables, gap fills, matching, true or false with a reason) and good words & phrases;
+  - SL and HL listening, read aloud with a different voice for each speaker;
+  - SL and HL reading papers laid out like the exam, with numbered lines;
+  - SL and HL writing prompts with a character counter, a format checklist for each text type, and drafts saved in the browser (copy or download them);
+  - the unit's new characters, each with its radical, structure, stroke-order animation and tracing practice.
+
+  Built so far: all five units of *Identities* (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures*, 语言与身份认同 *Language and Identity*) and the first unit of *Experiences* (休闲活动 *Leisure Activities*). Progress is saved in the browser, and you can filter a unit to SL or HL.
 
 **Community and progress**
 - Accounts with email/password or Google Sign-In, forgot-username and password-reset flows.
@@ -23,7 +31,11 @@ Mandalink teaches Chinese through its **214 Kangxi radicals**, the small compone
 - **Profiles** with bios, avatars and custom photo uploads (approved by an admin first), and clickable profiles for other learners.
 - **Achievements and badges**, including a featured badge, timed badge drops, quest badges and a Hall of Fame.
 - An **announcement board** that can also be embedded on other sites (it powers the news on [rayanupadhyay.com](https://rayanupadhyay.com)).
-- Two visual themes (V1 and V2) with a theme switch.
+- An **About** page with the story of Mandalink.
+
+**On your phone**
+- **Installable web app (PWA):** a web manifest, icons and a service worker, so mandalink.org can be added to the home screen and opens full screen. iPhone users get a hint showing how (Share, then Add to Home Screen), and the layout respects the notch and home bar.
+- **Android app:** a Trusted Web Activity that opens mandalink.org full screen (`.well-known/assetlinks.json` links the two). The home page has a download button and a 45-second install walkthrough video.
 
 **Admin**
 - Dashboard with usage stats and page-view analytics, username/bio/avatar moderation, manual badge granting, badge-drop scheduling and announcement posting.
@@ -50,15 +62,15 @@ Mandalink2/
 │       ├── java/...         controllers, services, entities, repositories, security
 │       └── resources/
 │           ├── application.properties
-│           └── data/radicals.csv
+│           └── data/radicals.csv   the 5,000 characters (the first 214 are the radicals)
 └── frontend/                React (Vite) app
-    ├── public/              logos, announcements-embed.js
+    ├── public/              logos, app icons, manifest, service worker, install video, announcements-embed.js
     └── src/
         ├── pages/           Home, Radicals, Flashcards, Quiz, Timed, Stroke, AiHelp,
         │                    Worksheet, Ib, Leaderboard, Profile, Announcements, Admin, ...
         ├── components/      Nav, badges, toasts, auth guard, announcement manager
-        ├── ib/              IB course content
-        ├── styles/          shared styles and the V1/V2 themes
+        ├── ib/              IB course content: one file per unit, plus character data
+        ├── styles/          shared styles and the theme
         └── utils/           speech, badges, themes, image resizing
 ```
 
@@ -74,7 +86,7 @@ cp .env.example .env    # fill in values, or export them in your shell
 mvn spring-boot:run
 ```
 
-Without `DATABASE_URL` the backend falls back to a local H2 file database at `backend/data/mandalink-dev`. Radicals load automatically from `src/main/resources/data/radicals.csv` on first run. The API listens on `http://localhost:8080`.
+Without `DATABASE_URL` the backend falls back to a local H2 file database at `backend/data/mandalink-dev`. The 5,000 characters load automatically from `src/main/resources/data/radicals.csv` on first run. The API listens on `http://localhost:8080`.
 
 ### Frontend
 
