@@ -317,6 +317,109 @@ export const UNIT4 = {
       ]
     },
 
+    // ---------------------------------------------------------------- Exam reading SL
+    {
+      id: 'read-sl', kind: 'exam', level: 'SL',
+      label: '阅读', labelEn: 'Reading (SL)',
+      title: '旧停车场变成了滑板公园',
+      textType: '新闻报道 News report',
+      lines: [
+        '上个周末，南方某市一个废弃了五年的停车场重新开放了。不过，',
+        '这一次来的不是汽车，而是一群踩着滑板的年轻人。这里已经变',
+        '成了全市第一个由市民参与设计的滑板公园。',
+        '过去，城里的滑板爱好者找不到合适的地方练习，只能在广场和',
+        '地下通道里滑，常常被保安赶走。去年，二十岁的大学生小吴在',
+        '网上发起了一个调查，收集了两千多名滑板爱好者的意见，交给',
+        '了区政府。没想到，政府很快就决定把旧停车场改建成公园。',
+        '在设计的过程中，小吴和朋友们多次跟设计师开会，提出了不少',
+        '建议：坡道要有高有低，新手和高手都能用；还要留出一块平地，',
+        '给小朋友学滑板。公园旁边还建了一个小咖啡馆和休息区。',
+        '开放当天，五十多岁的陈先生也带着十岁的儿子来了。"我年轻',
+        '的时候也玩过滑板，那时候被人说是不务正业。"他笑着说，"现',
+        '在儿子可以光明正大地滑，我真羡慕他。"公园每天早上七点开',
+        '到晚上十点，免费对所有人开放。'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 'u4rsq1', type: 'short', q: '1. 这个停车场有多久没有用了？', accept: ['五年', '5年'], model: '五年' },
+            { id: 'u4rsq2', type: 'short', q: '2. 第1行中哪个词的意思是"不再使用"？', accept: ['废弃'], model: '废弃' },
+            { id: 'u4rsq3', type: 'short', q: '3. 这个滑板公园有什么特别的地方？', accept: ['参与设计', '市民'], model: '它是全市第一个由市民参与设计的滑板公园。' }
+          ] },
+        { instr: '根据第4–7行，回答下面的问题。', instrEn: 'Using lines 4–7, answer the questions.',
+          questions: [
+            { id: 'u4rsq4', type: 'table', rows: [
+              { label: '4. 以前滑板爱好者在哪里练习（写出一个）', accept: ['广场', '地下通道'], model: '广场 / 地下通道' },
+              { label: '5. 小吴收集了多少人的意见', accept: ['两千', '2000', '二千'], model: '两千多名滑板爱好者' }
+            ] },
+            { id: 'u4rsq6', type: 'short', q: '6. 小吴把调查交给区政府以后，结果怎么样？', accept: ['改建', '公园'], model: '政府很快决定把旧停车场改建成滑板公园。' }
+          ] },
+        { instr: '根据第8–14行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 8–14: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 'u4rstf', type: 'tf', items: [
+            { n: 7, stem: '公园的坡道都很高，只适合高手。', answer: false, accept: ['有高有低', '新手'], model: '坡道有高有低，新手和高手都能用。' },
+            { n: 8, stem: '公园给小朋友留了一块地方学滑板。', answer: true, accept: ['平地'], model: '还要留出一块平地，给小朋友学滑板。' },
+            { n: 9, stem: '陈先生年轻的时候没有玩过滑板。', answer: false, accept: ['也玩过'], model: '我年轻的时候也玩过滑板。' },
+            { n: 10, stem: '进公园要买门票。', answer: false, accept: ['免费'], model: '公园免费对所有人开放。' }
+          ] }] }
+      ]
+    },
+
+    // ---------------------------------------------------------------- Exam reading HL
+    {
+      id: 'read-hl', kind: 'exam', level: 'HL',
+      label: '阅读', labelEn: 'Reading (HL)',
+      title: '"圈子"里的我们',
+      textType: '专栏 Column',
+      lines: [
+        '"你是哪个圈的？"如果你常上网，一定听过这个问题。汉服圈、',
+        '动漫圈、电竞圈、说唱圈……在互联网时代，几乎每一种爱好都',
+        '形成了自己的"圈子"，有自己的语言、规矩，甚至"入圈"考试。',
+        '社会学家认为，圈子满足了年轻人两个重要的需要。一是认同：',
+        '在学校和家里，你的爱好也许没人理解，但在圈子里，大家一看',
+        '就懂你。二是表达：许多年轻人在圈子里写文章、做视频、组织',
+        '活动，第一次发现自己也能创造一些东西。',
+        '然而，圈子也有它的"围墙"。有的圈子对新人很不友好，看不起',
+        '"不够懂"的人；有的圈子之间互相攻击，把不同的爱好看成敌人。',
+        '更值得注意的是，算法会不停地给你推荐你已经喜欢的内容，让',
+        '你越来越难听到圈外的声音。久而久之，圈子就成了"回音室"。',
+        '怎样才能既享受圈子带来的快乐，又不被它困住？一位研究青少',
+        '年文化的学者建议：不妨同时加入两三个完全不同的圈子；遇到',
+        '跟自己观点不同的人，先问"为什么"，而不是急着反驳。',
+        '说到底，圈子应该是一扇门，而不是一堵墙。它让我们找到同类，',
+        '也应该让我们更有勇气走出去，认识那些和我们不一样的人。'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 'u4rhq1', type: 'short', q: '1. 写出文中提到的两个"圈子"。', parts: [
+              { label: '(i)', accept: ['汉服', '动漫', '电竞', '说唱'], model: '汉服圈' },
+              { label: '(ii)', accept: ['汉服', '动漫', '电竞', '说唱'], model: '动漫圈 / 电竞圈 / 说唱圈' }
+            ] },
+            { id: 'u4rhq2', type: 'short', q: '2. 每个圈子都有自己的什么？写出一样。', accept: ['语言', '规矩', '考试'], model: '语言 / 规矩 / "入圈"考试' }
+          ] },
+        { instr: '根据第4–7行，回答下面的问题。', instrEn: 'Using lines 4–7, answer the questions.',
+          questions: [
+            { id: 'u4rhq3', type: 'table', rows: [
+              { label: '3. 圈子满足的第一个需要', accept: ['认同'], model: '认同' },
+              { label: '4. 圈子满足的第二个需要', accept: ['表达'], model: '表达' }
+            ] },
+            { id: 'u4rhq5', type: 'short', q: '5. 第5–6行"大家一看就懂你"是什么意思？', accept: ['理解', '不用解释', '马上'], model: '不用解释，大家马上就能理解你。' }
+          ] },
+        { instr: '根据第8–11行，回答下面的问题。', instrEn: 'Using lines 8–11, answer the questions.',
+          questions: [
+            { id: 'u4rhq6', type: 'short', q: '6. 有的圈子对新人怎么样？', accept: ['不友好', '看不起'], model: '很不友好，看不起"不够懂"的人。' },
+            { id: 'u4rhq7', type: 'short', q: '7. 为什么算法会让人越来越难听到圈外的声音？', accept: ['推荐', '已经喜欢'], model: '它会不停地推荐你已经喜欢的内容。' },
+            { id: 'u4rhq8', type: 'short', q: '8. 文中哪个词指"只能听到跟自己一样的声音的地方"？', accept: ['回音室'], model: '回音室' }
+          ] },
+        { instr: '根据第12–16行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 12–16: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 'u4rhtf', type: 'tf', items: [
+            { n: 9, stem: '学者建议只加入一个圈子。', answer: false, accept: ['两三个'], model: '不妨同时加入两三个完全不同的圈子。' },
+            { n: 10, stem: '遇到观点不同的人，学者建议马上反驳。', answer: false, accept: ['先问', '不是急着反驳'], model: '先问"为什么"，而不是急着反驳。' },
+            { n: 11, stem: '作者认为，圈子应该是一扇门。', answer: true, accept: ['一扇门'], model: '圈子应该是一扇门，而不是一堵墙。' }
+          ] }] }
+      ]
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
