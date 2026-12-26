@@ -4,19 +4,20 @@ import { TextLesson, Listening, ExamReading, Writing, Characters, WordList, load
 import { CH1 } from '../igcse/ch1.js'
 import { CH2 } from '../igcse/ch2.js'
 import { CH3 } from '../igcse/ch3.js'
+import { CH4 } from '../igcse/ch4.js'
 import { speakChinese, isSpeechSupported } from '../utils/speech.js'
 import './Ib.css'
 import './Igcse.css'
 
 // ---------------------------------------------------------------- course map
 // Cambridge IGCSE Mandarin as a Foreign Language (0547): five topic areas, 25 chapters.
-// Every passage, script and question is original to Mandalink. Chapters 1 to 3 are built so far.
+// Every passage, script and question is original to Mandalink. Chapters 1 to 4 are built so far.
 const COURSE = [
   { letter: 'A', zh: '日常活动', en: 'Everyday activities', chapters: [
     { no: 1, zh: '问候与介绍', en: 'Greetings and introductions', data: CH1 },
     { no: 2, zh: '家庭和宠物', en: 'Family and pets', data: CH2 },
     { no: 3, zh: '我的每一天', en: 'Everyday life', data: CH3 },
-    { no: 4, zh: '爱好', en: 'Hobbies' },
+    { no: 4, zh: '爱好', en: 'Hobbies', data: CH4 },
     { no: 5, zh: '饮食', en: 'Eating and drinking' }
   ] },
   { letter: 'B', zh: '个人与社会', en: 'Personal and social life', chapters: [
