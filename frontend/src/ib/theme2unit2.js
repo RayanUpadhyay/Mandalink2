@@ -165,6 +165,62 @@ export const T2UNIT2 = {
         items: [['我写这封邮件，是想反映……', 'I am writing to raise…'], ['没有给我们任何解释或补偿', 'gave us no explanation or compensation'], ['希望在一周内收到你们的回复', 'I hope to hear from you within a week']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '外公的老地图',
+      textType: '散文 Personal essay',
+      meta: [['作者', '何以宁']],
+      paragraphs: [
+        '外公书桌的抽屉里，一直放着一张发黄的地图。地图上，有人用红笔画了一条长长的线，从南方的一个小镇一直画到北京。小时候我问外公，这是什么？他只是笑笑，说："等你长大了再告诉你。"',
+        '去年春天，外公八十岁了。生日那天，他终于讲了这张地图的故事。十八岁那年，外公考上了北京的大学。家里穷，买不起全程的火车票，他就跟两个同学一起，背着行李，坐一段火车，搭几段拉货的卡车，剩下的路就靠两条腿，一边打零工，一边往北走。他们走了一个多月，鞋子破了三双。地图上的红线，就是那时候一点一点画上去的。',
+        '"你外公是走着去上大学的。"外婆在旁边补充，语气里有一点儿骄傲。外公却摆摆手："那时候没觉得苦，一路上看到的东西，比书上写的多多了。"他说，他在黄河边第一次看见那么宽的河；在一个小村子里，一位老奶奶让他们住了三天，临走还塞给他们一袋馒头。',
+        '听完这个故事，我做了一个决定：今年暑假，带外公沿着那条红线再走一次。当然，这次我们坐的是高铁。将近十个小时的路，外公一直趴在窗口，一会儿说"这里以前是一片荒地"，一会儿说"这座桥以前没有"。到了黄河边，他站了很久，什么话也没说。',
+        '我们没能找到那个小村子，它也许早就变成了城市的一部分。但是外公说，没关系，那袋馒头的味道，他一直记得。',
+        '以前我以为，旅行就是去看新的地方。现在我才明白，有时候，旅行也是陪一个人回到他的过去，然后发现，有些东西在变，有些东西从来没有变过。'
+      ],
+      words: [
+        ['抽屉', 'chōuti', 'drawer'], ['发黄', 'fāhuáng', 'to turn yellow (with age)'], ['镇', 'zhèn', 'town'],
+        ['考上', 'kǎoshàng', 'to get into (a school) by exam'], ['行李', 'xíngli', 'luggage'], ['搭', 'dā', 'to get a lift on'],
+        ['卡车', 'kǎchē', 'truck, lorry'], ['零工', 'línggōng', 'odd jobs'], ['补充', 'bǔchōng', 'to add'],
+        ['骄傲', 'jiāo\'ào', 'proud'], ['摆手', 'bǎishǒu', 'to wave one\'s hand (to say no)'], ['塞', 'sāi', 'to press into (someone\'s hands)'],
+        ['馒头', 'mántou', 'steamed bun'], ['趴', 'pā', 'to lean on, to lie on one\'s front'], ['荒地', 'huāngdì', 'wasteland'],
+        ['陪', 'péi', 'to go with, to keep company']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't2u2thq1', type: 'short', q: '1. 地图上的红线是从哪里画到哪里的？', accept: ['小镇', '北京'], model: '从南方的一个小镇画到北京。' },
+            { id: 't2u2thq2', type: 'short', q: '2. 十八岁那年，外公为什么要去北京？', accept: ['大学'], model: '他考上了北京的大学。' },
+            { id: 't2u2thq3', type: 'short', q: '3. 外公为什么没有一直坐火车去北京？', accept: ['穷', '买不起'], model: '家里穷，买不起全程的火车票。' },
+            { id: 't2u2thq4', type: 'short', q: '4. 文中哪个词的意思是"临时的、不固定的工作"？', accept: ['零工'], model: '零工' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't2u2thq5', type: 'short', q: '5. 外婆说话的时候是什么语气？', accept: ['骄傲'], model: '有一点儿骄傲。' },
+            { id: 't2u2thq6', type: 'short', q: '6. 村子里的老奶奶为外公他们做了什么？写出两件。', parts: [
+              { label: '(i)', accept: ['住', '三天', '馒头'], model: '让他们住了三天' },
+              { label: '(ii)', accept: ['住', '三天', '馒头'], model: '临走塞给他们一袋馒头' }
+            ] },
+            { id: 't2u2thq7', type: 'short', q: '7. 坐高铁的时候，外公一直在做什么？', accept: ['窗口', '趴'], model: '趴在窗口看，说哪里以前是什么样子。' }
+          ] },
+        { instr: '根据⑤和⑥，回答下面的问题。', instrEn: 'Using paragraphs 5–6, answer the question.',
+          questions: [
+            { id: 't2u2thq8', type: 'short', q: '8. 作者现在怎样理解旅行？', accept: ['过去', '陪一个人'], model: '旅行也可以是陪一个人回到他的过去，发现有些东西在变，有些从来没有变过。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 't2u2thtf', type: 'tf', items: [
+            { n: 9, stem: '作者小时候，外公就讲了地图的故事。', answer: false, accept: ['长大了再告诉你', '八十岁'], model: '外公只是说"等你长大了再告诉你"，八十岁生日那天才讲。' },
+            { n: 10, stem: '外公觉得那次去北京的路很苦。', answer: false, accept: ['没觉得苦'], model: '那时候没觉得苦。' },
+            { n: 11, stem: '他们找到了那个小村子。', answer: false, accept: ['没能找到'], model: '我们没能找到那个小村子。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['一点一点画上去的', 'drawn on bit by bit'], ['比书上写的多多了', 'far more than any book says'], ['有些东西在变，有些东西从来没有变过', 'some things change, and some things never have']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
