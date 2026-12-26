@@ -168,6 +168,59 @@ export const T2UNIT3 = {
         items: [['不管刮风还是下雨', 'come rain or shine'], ['陪我们走过了最紧张的日子', 'saw us through the most stressful days'], ['请允许我代表全体毕业生说一声', 'allow me to say, on behalf of every graduate']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '父亲的自行车',
+      textType: '散文 Personal essay',
+      meta: [['作者', '吴念']],
+      paragraphs: [
+        '我家的阳台上，放着一辆很旧的黑色自行车。车铃早就不响了，车座的皮也裂开了。妈妈好几次想把它卖掉，爸爸都不同意。',
+        '这辆车是爸爸二十岁那年买的。那时候他在工厂当学徒，一个月的工资只有几十块钱，为了买它，他省吃俭用存了大半年。他骑着它去上班，骑着它去见我妈妈；结婚那天，还用它把妈妈从外婆家接了回来。妈妈说，那是她坐过的最"风光"的车。',
+        '我出生以后，自行车的前面多了一把小竹椅。每天早上，爸爸先送我去幼儿园，再去工厂。冬天风大，他就把我裹在他的大衣里，我只露出一个脑袋。我记得，那时候我最喜欢做的事，就是坐在前面数路边的树。',
+        '后来，家里买了汽车，自行车就被放到了阳台上。爸爸越来越忙，我们一家人很少一起出门。上了高中，我跟爸爸的话也越来越少，有时候一个星期都说不上几句。',
+        '去年夏天，爸爸生了一场病，医生让他多运动。有一天傍晚，他忽然把那辆旧自行车搬下了楼，修好了链条，打足了气，对我说："陪我骑一圈吧。"那天，我们沿着小时候走过的那条路，骑得很慢。路边的树变高了，有的已经不在了。爸爸骑在前面，我跟在后面，就像当年一样，只是这一次，是我在后面看着他的背影。',
+        '我终于明白爸爸为什么不肯卖掉它。那辆车装着他的青春，也装着我的童年。有些东西旧了，却一直是新的。'
+      ],
+      words: [
+        ['阳台', 'yángtái', 'balcony'], ['车铃', 'chēlíng', 'bicycle bell'], ['裂', 'liè', 'to crack, to split'],
+        ['学徒', 'xuétú', 'apprentice'], ['工资', 'gōngzī', 'wages'], ['省吃俭用', 'shěngchī jiǎnyòng', 'to scrimp and save'],
+        ['结婚', 'jiéhūn', 'to marry'], ['风光', 'fēngguāng', 'grand, impressive'], ['幼儿园', 'yòu\'éryuán', 'kindergarten'],
+        ['裹', 'guǒ', 'to wrap'], ['露出', 'lùchū', 'to show, to stick out'], ['傍晚', 'bàngwǎn', 'dusk'],
+        ['链条', 'liàntiáo', 'chain'], ['背影', 'bèiyǐng', 'someone seen from behind'], ['青春', 'qīngchūn', 'youth'],
+        ['童年', 'tóngnián', 'childhood']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't2u3thq1', type: 'short', q: '1. 这辆自行车现在是什么样子？写出一点。', accept: ['车铃', '不响', '车座', '裂'], model: '车铃早就不响了 / 车座的皮裂开了' },
+            { id: 't2u3thq2', type: 'short', q: '2. 爸爸二十岁的时候在做什么工作？', accept: ['学徒'], model: '在工厂当学徒。' },
+            { id: 't2u3thq3', type: 'short', q: '3. 文中哪个成语的意思是"吃的、用的都很节省"？', accept: ['省吃俭用'], model: '省吃俭用' },
+            { id: 't2u3thq4', type: 'short', q: '4. 结婚那天，爸爸用自行车做了什么？', accept: ['接'], model: '把妈妈从外婆家接了回来。' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't2u3thq5', type: 'short', q: '5. 冬天，爸爸怎样让作者不冷？', accept: ['裹', '大衣'], model: '把作者裹在他的大衣里。' },
+            { id: 't2u3thq6', type: 'short', q: '6. 小时候，作者坐在车前最喜欢做什么？', accept: ['数', '树'], model: '数路边的树。' },
+            { id: 't2u3thq7', type: 'short', q: '7. 上高中以后，作者和爸爸的关系怎么样了？', accept: ['话越来越少', '说不上几句'], model: '话越来越少，有时候一个星期都说不上几句。' }
+          ] },
+        { instr: '根据⑤和⑥，回答下面的问题。', instrEn: 'Using paragraphs 5–6, answer the questions.',
+          questions: [
+            { id: 't2u3thq8', type: 'short', q: '8. 爸爸为什么又骑起了自行车？', accept: ['病', '运动'], model: '他生了一场病，医生让他多运动。' },
+            { id: 't2u3thq9', type: 'short', q: '9. 作者认为，那辆车里装着什么？', accept: ['青春', '童年'], model: '爸爸的青春和作者的童年。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 't2u3thtf', type: 'tf', items: [
+            { n: 10, stem: '妈妈一直想留着这辆自行车。', answer: false, accept: ['卖掉'], model: '妈妈好几次想把它卖掉。' },
+            { n: 11, stem: '那天骑车的时候，作者骑在爸爸前面。', answer: false, accept: ['爸爸骑在前面', '跟在后面'], model: '爸爸骑在前面，我跟在后面。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['那是她坐过的最"风光"的车', 'it was the grandest ride she ever had'], ['有时候一个星期都说不上几句', 'sometimes we barely spoke all week'], ['有些东西旧了，却一直是新的', 'some things grow old, yet stay new']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
