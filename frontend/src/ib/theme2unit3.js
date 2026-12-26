@@ -314,6 +314,108 @@ export const T2UNIT3 = {
       ]
     },
 
+    // ---------------------------------------------------------------- Exam reading SL
+    {
+      id: 'read-sl', kind: 'exam', level: 'SL',
+      label: '阅读', labelEn: 'Reading (SL)',
+      title: '八十二岁的"大学新生"',
+      textType: '新闻报道 News report',
+      lines: [
+        '九月一日，市老年大学迎来了新学期。在三百多名新生里，八十二',
+        '岁的周秀英奶奶特别显眼：她背着书包，第一个走进了国画班的教室。',
+        '周奶奶年轻时在邮局工作，一直很喜欢画画，可是家里孩子多，工',
+        '作又忙，根本没有时间。"那时候，能吃饱饭就不错了，哪有空画',
+        '画？"退休以后，她又要帮着带孙子，画画的事就一直放着。',
+        '今年春天，最小的孙女也上了大学。周奶奶说，她终于有了属于自',
+        '己的时间。在孙女的帮助下，她在网上报了名，成了国画班年龄最',
+        '大的学生。',
+        '开学第一天，老师教大家画竹子。周奶奶的手有点儿抖，画了五六',
+        '张才满意。下课以后，她把作品拍下来，发到了家里的微信群。孙',
+        '女马上回复："奶奶，你比我画得好！"',
+        '老年大学的校长说，这几年报名的人越来越多，热门的课一开放就',
+        '被抢光。除了国画，书法、摄影、智能手机使用和合唱也很受欢迎。'
+      ],
+      groups: [
+        { instr: '根据第1–2行，回答下面的问题。', instrEn: 'Using lines 1–2, answer the questions.',
+          questions: [
+            { id: 't2u3rsq1', type: 'short', q: '1. 周奶奶今年多大？', accept: ['八十二', '82'], model: '八十二岁' },
+            { id: 't2u3rsq2', type: 'short', q: '2. 周奶奶上的是什么班？', accept: ['国画'], model: '国画班' },
+            { id: 't2u3rsq3', type: 'short', q: '3. 第2行中哪个词的意思是"很容易被人看到，很引人注意"？', accept: ['显眼'], model: '显眼' }
+          ] },
+        { instr: '根据第3–8行，回答下面的问题。', instrEn: 'Using lines 3–8, answer the questions.',
+          questions: [
+            { id: 't2u3rsq4', type: 'table', rows: [
+              { label: '4. 周奶奶年轻时没时间画画的原因', accept: ['孩子多', '工作', '忙'], model: '家里孩子多，工作又忙。' },
+              { label: '5. 退休以后，她忙着做什么', accept: ['带孙子'], model: '帮着带孙子' }
+            ] },
+            { id: 't2u3rsq6', type: 'short', q: '6. 谁帮周奶奶在网上报了名？', accept: ['孙女'], model: '她的孙女' }
+          ] },
+        { instr: '根据第9–13行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 9–13: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 't2u3rstf', type: 'tf', items: [
+            { n: 7, stem: '开学第一天，周奶奶画的第一张就很满意。', answer: false, accept: ['五六张'], model: '周奶奶的手有点儿抖，画了五六张才满意。' },
+            { n: 8, stem: '周奶奶把作品发到了家里的微信群。', answer: true, accept: ['微信群'], model: '她把作品拍下来，发到了家里的微信群。' },
+            { n: 9, stem: '老年大学热门的课很容易报上。', answer: false, accept: ['抢光'], model: '热门的课一开放就被抢光。' },
+            { n: 10, stem: '老年大学也有教用智能手机的课。', answer: true, accept: ['智能手机'], model: '书法、摄影、智能手机使用和合唱也很受欢迎。' }
+          ] }] }
+      ]
+    },
+
+    // ---------------------------------------------------------------- Exam reading HL
+    {
+      id: 'read-hl', kind: 'exam', level: 'HL',
+      label: '阅读', labelEn: 'Reading (HL)',
+      title: '你的人生故事，是谁写的？',
+      textType: '专栏 Column',
+      lines: [
+        '打开社交媒体，每个人的生活好像都很精彩：有人在海边看日出，',
+        '有人拿到了名校的录取通知书，有人在健身房练出了漂亮的肌肉。',
+        '我们一边点赞，一边忍不住拿自己跟他们比，越比越觉得自己的生',
+        '活平淡无奇。',
+        '可是我们看到的，真的是别人的人生吗？一位写了二十年传记的作',
+        '家说，写一个人的一生，最难的不是记录他成功的时刻，而是写出',
+        '那些没有人看见的日子：失眠的夜晚、被拒绝的信、犹豫了很久才',
+        '做出的决定。"正是这些日子，才让一个人成为他自己。"',
+        '社交媒体上的故事却恰恰相反。它们往往只有"高光时刻"，没有过',
+        '程。人们把这种经过挑选的自我展示叫做"人设"。人设本身并不',
+        '一定是坏事，每个人都希望给别人留下好印象。问题在于，当我们',
+        '把别人的人设当成真实的人生，又按照人设来要求自己的时候，我',
+        '们就把写自己故事的笔，交给了别人。',
+        '那么，怎样才能把笔拿回来？也许可以从一些小事做起：每天写几',
+        '行只给自己看的日记，记下当天真实的心情；跟朋友聊天的时候，',
+        '不只说好消息，也说说最近的烦恼。人生的故事不需要每一页都精',
+        '彩，但每一页都应该是自己写的。'
+      ],
+      groups: [
+        { instr: '根据第1–4行，回答下面的问题。', instrEn: 'Using lines 1–4, answer the questions.',
+          questions: [
+            { id: 't2u3rhq1', type: 'short', q: '1. 在社交媒体上，别人的生活看起来怎么样？', accept: ['精彩'], model: '好像都很精彩。' },
+            { id: 't2u3rhq2', type: 'short', q: '2. 跟别人比以后，我们会觉得自己的生活怎么样？', accept: ['平淡无奇'], model: '平淡无奇' }
+          ] },
+        { instr: '根据第5–8行，回答下面的问题。', instrEn: 'Using lines 5–8, answer the questions.',
+          questions: [
+            { id: 't2u3rhq3', type: 'short', q: '3. 作家认为，写一个人的一生，最难的是什么？', accept: ['没有人看见的日子'], model: '写出那些没有人看见的日子。' },
+            { id: 't2u3rhq4', type: 'short', q: '4. "没有人看见的日子"包括什么？写出两个例子。', parts: [
+              { label: '(i)', accept: ['失眠', '被拒绝', '犹豫'], model: '失眠的夜晚' },
+              { label: '(ii)', accept: ['失眠', '被拒绝', '犹豫'], model: '被拒绝的信 / 犹豫了很久才做出的决定' }
+            ] }
+          ] },
+        { instr: '根据第9–13行，回答下面的问题。', instrEn: 'Using lines 9–13, answer the questions.',
+          questions: [
+            { id: 't2u3rhq5', type: 'short', q: '5. 社交媒体上的故事有什么特点？', accept: ['高光时刻', '没有过程'], model: '往往只有"高光时刻"，没有过程。' },
+            { id: 't2u3rhq6', type: 'short', q: '6. 文中哪个词指"经过挑选的自我展示"？', accept: ['人设'], model: '人设' },
+            { id: 't2u3rhq7', type: 'short', q: '7. 作者认为，什么时候我们就把写自己故事的笔交给了别人？', accept: ['当成真实', '要求自己'], model: '把别人的人设当成真实的人生，又按照人设来要求自己的时候。' }
+          ] },
+        { instr: '根据第14–17行，回答下面的问题。', instrEn: 'Using lines 14–17, answer the question.',
+          questions: [{ id: 't2u3rhq8', type: 'short', q: '8. 作者建议怎样把笔拿回来？写出一种做法。', accept: ['日记', '烦恼', '好消息'], model: '每天写几行只给自己看的日记 / 聊天时也说说最近的烦恼' }] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 't2u3rhtf', type: 'tf', items: [
+            { n: 9, stem: '作者认为人设一定是坏事。', answer: false, accept: ['并不一定是坏事', '不一定'], model: '人设本身并不一定是坏事。' },
+            { n: 10, stem: '作者认为人生的每一页都应该很精彩。', answer: false, accept: ['不需要每一页都精彩', '不需要'], model: '人生的故事不需要每一页都精彩。' },
+            { n: 11, stem: '作者认为人生的故事应该由自己来写。', answer: true, accept: ['自己写的'], model: '每一页都应该是自己写的。' }
+          ] }] }
+      ]
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
