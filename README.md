@@ -47,7 +47,7 @@ Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radic
 | Frontend | React 18, Vite 5, React Router 6, Hanzi Writer |
 | Backend | Java 17, Spring Boot 3.3 (Web, Data JPA, Security, Validation), JJWT |
 | Database | PostgreSQL in production, H2 file database for local dev |
-| AI | Groq (`llama-3.1-8b-instant` by default) |
+| AI | Groq (`openai/gpt-oss-20b` by default) |
 | Email | Resend (optional, for password resets) |
 | Hosting | Render (Docker web service + static site + Postgres) |
 
