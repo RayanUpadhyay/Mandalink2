@@ -1,0 +1,173 @@
+// IB Chinese B — Theme 3 Human Ingenuity, Unit 1 技术和科技创新 Technology and Scientific Innovation.
+// Same structure, section order, question formats and word counts as the earlier units (the iChinese
+// coursebook formula). All passages, scripts and questions are original to Mandalink.
+// Question types are documented at the top of unit1.js; TEXT_TYPES (the writing format guides) live there too.
+
+export const T3UNIT1 = {
+  id: 't3u1',
+  themeNo: 3,
+  themeZh: '人类发明创造',
+  themeEn: 'Human Ingenuity',
+  no: 1,
+  zh: '技术和科技创新',
+  en: 'Technology and Scientific Innovation',
+  intro: '饭桌上的手机、能吃的吸管、走进教室的机器人……本单元探讨科技怎样改变我们的生活，也思考人和机器之间的界限在哪里。',
+  sections: [
+    // ---------------------------------------------------------------- Text 1
+    {
+      id: 'text1', kind: 'text', level: 'SL',
+      label: '课文一', labelEn: 'Text 1',
+      title: '我家的"无手机晚餐"',
+      textType: '博客 Blog post',
+      meta: [['博主', '陈思远'], ['发布日期', '10月15日']],
+      paragraphs: [
+        '上个月的一天晚上，妈妈做了一桌子菜，可是饭桌上没有一个人说话：爸爸在回工作邮件，我在看短视频，连七岁的弟弟都在玩平板电脑。妈妈放下筷子，叹了一口气说："我们好像四个住在同一个房子里的陌生人。"',
+        '那天晚上，我们开了一次家庭会议，决定从第二天开始实行"无手机晚餐"：吃饭前，每个人把手机放进门口的一个篮子里，吃完饭再拿出来。谁先忍不住去拿手机，谁就洗一个星期的碗。',
+        '第一个星期{{6}}不容易。爸爸常常说"我只看一眼，有急事"，{{7}}被我们"抓"了好几次，洗了整整一个星期的碗。我自己{{8}}也很不习惯，总觉得会错过什么重要的消息。',
+        '{{9}}，事情慢慢有了变化。我们开始聊学校里发生的事，聊爸爸工作上遇到的问题，弟弟还给我们讲了一个他自己编的故事。我发现，我已经很久{{10}}这样好好地跟家人说话了。',
+        '当然，我不是说手机不好。手机让我们查资料更方便，也让我们能跟远方的朋友联系。可是，科技应该让人和人更近，而不是更远。现在，我们家已经坚持了一个月，连爸爸都说，这是他一天中最放松的时候。'
+      ],
+      words: [
+        ['短视频', 'duǎn shìpín', 'short videos'], ['平板电脑', 'píngbǎn diànnǎo', 'tablet'], ['叹气', 'tànqì', 'to sigh'],
+        ['陌生人', 'mòshēngrén', 'stranger'], ['会议', 'huìyì', 'meeting'], ['实行', 'shíxíng', 'to put into practice'],
+        ['篮子', 'lánzi', 'basket'], ['忍不住', 'rěnbuzhù', 'cannot help (doing)'], ['急事', 'jíshì', 'something urgent'],
+        ['抓', 'zhuā', 'to catch'], ['错过', 'cuòguò', 'to miss'], ['消息', 'xiāoxi', 'news, message'],
+        ['编', 'biān', 'to make up (a story)'], ['资料', 'zīliào', 'information, material'], ['联系', 'liánxì', 'to contact'],
+        ['坚持', 'jiānchí', 'to keep at, to persist'], ['放松', 'fàngsōng', 'relaxed; to relax']
+      ],
+      groups: [
+        { instr: '根据①，填写下面的表格。', instrEn: 'Using paragraph 1, complete the table.',
+          questions: [{ id: 't3u1t1q1', type: 'table', rows: [
+            { label: '1. 爸爸在饭桌上做什么', accept: ['邮件'], model: '回工作邮件' },
+            { label: '2. 作者在饭桌上做什么', accept: ['短视频', '视频'], model: '看短视频' },
+            { label: '3. 弟弟在饭桌上做什么', accept: ['平板'], model: '玩平板电脑' }
+          ] }] },
+        { instr: '根据②，回答下面的问题。', instrEn: 'Using paragraph 2, answer the questions.',
+          questions: [
+            { id: 't3u1t1q4', type: 'short', q: '4. 吃饭前，每个人要把手机放在哪里？', accept: ['篮子'], model: '门口的一个篮子里。' },
+            { id: 't3u1t1q5', type: 'short', q: '5. 先去拿手机的人要做什么？', accept: ['洗', '碗'], model: '洗一个星期的碗。' }
+          ] },
+        { instr: '根据③和④，从下面提供的词汇中选出合适的词填空。', instrEn: 'Using paragraphs 3–4, fill each numbered gap with a word from the box.',
+          questions: [{ id: 't3u1t1gap', type: 'gap',
+            bank: ['真的', '结果', '一开始', '后来', '没有', '已经', '所以', '马上'],
+            gaps: [{ n: 6, answer: '真的' }, { n: 7, answer: '结果' }, { n: 8, answer: '一开始' }, { n: 9, answer: '后来' }, { n: 10, answer: '没有' }] }] },
+        { instr: '根据④和⑤，选出最合适左边句子的结尾。', instrEn: 'Using paragraphs 4–5, choose the best ending for each sentence.',
+          questions: [{ id: 't3u1t1match', type: 'match',
+            options: { A: '讲了一个他自己编的故事。', B: '让人和人更近，而不是更远。', C: '是他一天中最放松的时候。', D: '每天都要看很多邮件。', E: '让我们查资料更方便。' },
+            items: [
+              { n: 11, stem: '弟弟在晚饭的时候……', answer: 'A' },
+              { n: 12, stem: '作者认为，科技应该……', answer: 'B' },
+              { n: 13, stem: '爸爸说，无手机晚餐……', answer: 'C' }
+            ] }] },
+        { instr: '根据⑤，回答下面的问题。', instrEn: 'Using paragraph 5, answer the question.',
+          questions: [{ id: 't3u1t1q14', type: 'short', q: '14. 作者认为手机有什么好处？写出一点。', accept: ['查资料', '联系', '方便'], model: '查资料更方便 / 能跟远方的朋友联系' }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['四个住在同一个房子里的陌生人', 'four strangers living under one roof'], ['谁先忍不住……，谁就……', 'whoever gives in first has to…'], ['让人和人更近，而不是更远', 'bring people closer, not push them apart']] }
+    },
+
+    // ---------------------------------------------------------------- Text 2
+    {
+      id: 'text2', kind: 'text', level: 'SL',
+      label: '课文二', labelEn: 'Text 2',
+      title: '一根能吃的吸管',
+      textType: '新闻报道 News report',
+      meta: [['栏目', '校园科技'], ['记者', '黄晓峰']],
+      paragraphs: [
+        '在今年的全市青少年科技创新大赛上，三名高二学生发明的"大米吸管"获得了一等奖。这种吸管用大米和木薯粉做成，用完以后可以直接吃掉，就算扔掉，几个月内也会在土里自然分解。',
+        '小组的组长苏雨晴说，这个想法来自一次海边的志愿者活动。"那天我们在沙滩上捡了两个小时的垃圾，捡到最多的就是塑料吸管。一根吸管只用几分钟，却要几百年才能分解。"',
+        '为了做出一根不容易变软的吸管，他们试了二十多种配方。一开始，吸管放进冷饮里不到十分钟就软了；后来，他们调整了米粉和水的比例，又改进了烘干的温度，终于让吸管在饮料里保持一个小时以上不变形。',
+        '指导老师说，这个项目最可贵的地方，不是最后的结果，而是学生们面对失败的态度。"他们失败了二十多次，每一次都认真记录原因，从来没有想过放弃。"',
+        '目前，学校附近的两家奶茶店已经开始试用大米吸管。不过，小组成员也承认，这种吸管的成本比塑料吸管高三倍左右，而且在热饮里还不能用太久。他们下一步的目标，是让吸管更便宜，也更耐热。'
+      ],
+      words: [
+        ['发明', 'fāmíng', 'to invent'], ['吸管', 'xīguǎn', 'drinking straw'], ['木薯粉', 'mùshǔfěn', 'tapioca flour'],
+        ['分解', 'fēnjiě', 'to break down, to decompose'], ['组长', 'zǔzhǎng', 'team leader'], ['志愿者', 'zhìyuànzhě', 'volunteer'],
+        ['塑料', 'sùliào', 'plastic'], ['配方', 'pèifāng', 'recipe, formula'], ['调整', 'tiáozhěng', 'to adjust'],
+        ['比例', 'bǐlì', 'proportion, ratio'], ['烘干', 'hōnggān', 'to dry by heating'], ['变形', 'biànxíng', 'to lose shape'],
+        ['可贵', 'kěguì', 'valuable, admirable'], ['态度', 'tàidu', 'attitude'], ['承认', 'chéngrèn', 'to admit'],
+        ['成本', 'chéngběn', 'cost (of making)'], ['耐热', 'nàirè', 'heat-resistant']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't3u1t2q1', type: 'short', q: '1. "大米吸管"是用什么做的？', accept: ['大米', '木薯'], model: '大米和木薯粉。' },
+            { id: 't3u1t2q2', type: 'short', q: '2. 用完的大米吸管可以怎么处理？写出两种。', parts: [
+              { label: '(i)', accept: ['吃', '分解', '扔'], model: '直接吃掉' },
+              { label: '(ii)', accept: ['吃', '分解', '扔'], model: '扔掉以后几个月内在土里自然分解' }
+            ] },
+            { id: 't3u1t2q3', type: 'short', q: '3. 发明吸管的想法是从哪里来的？', accept: ['志愿者', '海边', '沙滩'], model: '一次海边的志愿者活动（在沙滩上捡垃圾）。' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't3u1t2q4', type: 'short', q: '4. 他们一共试了多少种配方？', accept: ['二十多', '20多'], model: '二十多种' },
+            { id: 't3u1t2q5', type: 'short', q: '5. 为了让吸管不容易变软，他们做了哪些改变？写出一点。', accept: ['比例', '温度', '烘干'], model: '调整了米粉和水的比例 / 改进了烘干的温度' },
+            { id: 't3u1t2q6', type: 'short', q: '6. 文中哪个词的意思是"做东西需要花的钱"？', accept: ['成本'], model: '成本' },
+            { id: 't3u1t2q7', type: 'short', q: '7. 老师认为这个项目最可贵的地方是什么？', accept: ['失败', '态度'], model: '学生们面对失败的态度。' }
+          ] },
+        { instr: '根据⑤，填写下面的表格。', instrEn: 'Using paragraph 5, complete the table.',
+          questions: [{ id: 't3u1t2q8', type: 'table', rows: [
+            { label: '8. 现在谁在试用这种吸管', accept: ['奶茶店'], model: '学校附近的两家奶茶店' },
+            { label: '9. 大米吸管的一个问题', accept: ['成本', '高', '热饮'], model: '成本比塑料吸管高三倍左右 / 在热饮里不能用太久' },
+            { label: '10. 小组下一步的目标', accept: ['便宜', '耐热'], model: '让吸管更便宜，也更耐热' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['只用几分钟，却要几百年才能分解', 'used for minutes, yet it takes centuries to break down'], ['不是最后的结果，而是……', 'not the end result, but…'], ['从来没有想过放弃', 'never once thought of giving up']] }
+    },
+
+    // ---------------------------------------------------------------- Text 3
+    {
+      id: 'text3', kind: 'text', level: 'SL',
+      label: '课文三', labelEn: 'Text 3',
+      title: '机器人能代替老师吗？',
+      textType: '演讲 Speech',
+      meta: [['场合', '学校辩论周开幕'], ['演讲人', '高一学生 何嘉明']],
+      paragraphs: [
+        '尊敬的老师们、亲爱的同学们：大家好！今天我想跟大家讨论一个问题：机器人能代替老师吗？',
+        '先说说机器人的长处。机器人老师不会累，也不会发脾气，同一个问题，你问它一百遍，它也会耐心地回答一百遍。它还能记住每个学生做错的题，为每个人安排不同的练习。对于学得快或者学得慢的同学来说，这样的帮助是很有用的。',
+        '但是，教育不只是传授知识。我还记得初二那年，我因为父母离婚，成绩一落千丈。是班主任每天放学后留下来陪我聊天，让我慢慢重新找回了自信。这样的关心和理解，机器人能给吗？',
+        '另外，老师教给我们的，还有怎样跟别人合作、怎样面对失败、怎样做一个善良的人。这些东西，很难写成程序，只能在人与人的交流中慢慢学会。',
+        '所以，我的看法是：机器人可以成为老师的好帮手，替老师批改作业、回答简单的问题，让老师有更多时间关心每一个学生；但它代替不了老师。谢谢大家！'
+      ],
+      words: [
+        ['代替', 'dàitì', 'to replace'], ['讨论', 'tǎolùn', 'to discuss'], ['长处', 'chángchu', 'strength, good point'],
+        ['发脾气', 'fā píqi', 'to lose one\'s temper'], ['耐心', 'nàixīn', 'patient'], ['安排', 'ānpái', 'to arrange'],
+        ['传授', 'chuánshòu', 'to pass on (knowledge)'], ['离婚', 'líhūn', 'to divorce'], ['一落千丈', 'yí luò qiān zhàng', 'to drop sharply'],
+        ['班主任', 'bānzhǔrèn', 'form teacher'], ['自信', 'zìxìn', 'self-confidence'], ['合作', 'hézuò', 'to cooperate'],
+        ['善良', 'shànliáng', 'kind-hearted'], ['程序', 'chéngxù', 'program'], ['帮手', 'bāngshou', 'helper'],
+        ['批改', 'pīgǎi', 'to mark (homework)']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't3u1t3q1', type: 'short', q: '1. 这次演讲是在什么场合？', accept: ['辩论周'], model: '学校辩论周开幕' },
+            { id: 't3u1t3q2', type: 'short', q: '2. 机器人老师有哪些长处？写出两点。', parts: [
+              { label: '(i)', accept: ['不会累', '不会发脾气', '耐心', '记住', '不同的练习'], model: '不会累，也不会发脾气' },
+              { label: '(ii)', accept: ['不会累', '不会发脾气', '耐心', '记住', '不同的练习'], model: '能记住每个学生做错的题，安排不同的练习' }
+            ] }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't3u1t3q3', type: 'short', q: '3. 初二那年，何嘉明的成绩为什么一落千丈？', accept: ['离婚'], model: '因为父母离婚。' },
+            { id: 't3u1t3q4', type: 'short', q: '4. 班主任是怎样帮助他的？', accept: ['聊天', '陪'], model: '每天放学后留下来陪他聊天。' },
+            { id: 't3u1t3q5', type: 'short', q: '5. 文中哪个成语的意思是"一下子下降了很多"？', accept: ['一落千丈'], model: '一落千丈' },
+            { id: 't3u1t3q6', type: 'short', q: '6. 除了知识，老师还教给我们什么？写出一点。', accept: ['合作', '失败', '善良'], model: '怎样跟别人合作 / 怎样面对失败 / 怎样做一个善良的人' }
+          ] },
+        { instr: '根据⑤，回答下面的问题。', instrEn: 'Using paragraph 5, answer the questions.',
+          questions: [
+            { id: 't3u1t3q7', type: 'short', q: '7. 何嘉明认为机器人可以替老师做什么？写出一点。', accept: ['批改', '简单的问题'], model: '批改作业 / 回答简单的问题' },
+            { id: 't3u1t3q8', type: 'short', q: '8. 何嘉明的看法是什么？', accept: ['代替不了', '帮手'], model: '机器人可以成为老师的好帮手，但代替不了老师。' }
+          ] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['你问它一百遍，它也会耐心地回答一百遍', 'ask it a hundred times and it will patiently answer a hundred times'], ['教育不只是传授知识', 'education is more than passing on knowledge'], ['很难写成程序', 'hard to write into a program']] }
+    },
+
+    // ---------------------------------------------------------------- New characters
+    { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
+  ]
+}
