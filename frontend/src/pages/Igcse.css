@@ -1,0 +1,41 @@
+/* IGCSE course: the parts the IB pages don't have (the rest comes from Ib.css) */
+.ib-kind.k-learn { background: #c0392b; }
+.ib-kind.k-speaking { background: #d0782a; }
+.ib-kind.k-self { background: #4f8a3c; }
+
+.ig-objectives { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; }
+.ig-objectives li { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; padding: 8px 10px; border-radius: 10px; background: var(--blue-soft); }
+.ig-objectives b { font-size: 16px; }
+.ig-objectives span { color: var(--text-mid); font-size: 14px; }
+
+.ig-point { margin: 6px 0; color: var(--text-mid); line-height: 1.6; }
+.ig-examples { display: grid; gap: 8px; margin-top: 10px; }
+.ig-example { display: grid; gap: 2px; padding: 8px 12px; border-left: 3px solid var(--blue); background: #f8f6f1; border-radius: 0 8px 8px 0; }
+.ig-example b { font-size: 18px; }
+.ig-example span { color: var(--teal); font-size: 14px; }
+.ig-example em { color: var(--text-low); font-size: 14px; }
+.ig-say { margin-left: 6px; }
+
+.ig-culture { border-left: 4px solid #c0392b; }
+.ig-tip { border-left: 4px solid var(--gold); }
+.ig-culture p, .ig-tip p { margin: 6px 0 0; line-height: 1.65; color: var(--text-mid); }
+
+.ig-scenario { margin: 4px 0 10px; padding: 8px 12px; background: #fdf3e7; border-radius: 10px; color: var(--text-mid); }
+.ig-speak { padding: 10px 0; border-top: 1px dashed var(--panel-border); }
+.ig-speak:first-of-type { border-top: 0; }
+.ig-speak-q { display: flex; align-items: center; gap: 8px; font-size: 17px; }
+.ig-speak-n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #d0782a; color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.ig-speak-en { margin: 2px 0 4px 32px; color: var(--text-low); font-size: 14px; }
+.ig-speak .ib-linkbtn { margin-left: 32px; }
+.ig-model { margin: 6px 0 0 32px; padding: 8px 12px; border-radius: 10px; background: #e4f3ef; color: var(--text-hi); line-height: 1.6; }
+
+.ig-self { list-style: none; margin: 4px 0 10px; padding: 0; display: grid; gap: 6px; }
+.ig-self label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+.ig-self label:hover { background: var(--blue-soft); }
+.ig-self input { margin-top: 4px; width: 18px; height: 18px; flex: none; accent-color: var(--teal); }
+.ig-self span { display: grid; }
+.ig-self em { color: var(--text-low); font-size: 14px; font-style: normal; }
+
+@media (max-width: 560px) {
+  .ig-speak-en, .ig-speak .ib-linkbtn, .ig-model { margin-left: 0; }
+}
