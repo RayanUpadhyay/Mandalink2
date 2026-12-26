@@ -2,7 +2,7 @@
 
 **Learn the building blocks of Mandarin.** Live at **[mandalink.org](https://mandalink.org)**.
 
-Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radicals**: the small components that keep appearing inside other characters. Once you can spot them, unfamiliar characters stop looking like random strokes and start giving you clues. From there it works up through the most common characters in four tiers. The app wraps that in flashcards, quizzes, timed challenges, stroke-order practice, printable worksheets, an AI tutor, a full IB Chinese B course, and enough XP, badges and leaderboards to keep you coming back. It runs in the browser, installs on a phone's home screen, and has an Android app.
+Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radicals**: the small components that keep appearing inside other characters. Once you can spot them, unfamiliar characters stop looking like random strokes and start giving you clues. From there it works up through the most common characters in four tiers. The app wraps that in flashcards, quizzes, timed challenges, stroke-order practice, printable worksheets, an AI tutor, a full IB Chinese B course, an IGCSE Mandarin course, and enough XP, badges and leaderboards to keep you coming back. It runs in the browser, installs on a phone's home screen, and has an Android app.
 
 > **Mandalink2 is a complete rewrite.** The first version, a single-file Python/Streamlit app, lives at **[MyChineseApp](https://github.com/RayanUpadhyay/MyChineseApp)**. It hit the limits of Streamlit (whole-script reruns on every click, no real URLs, styling through injected HTML, no API), so Mandalink was rebuilt from the ground up as a React frontend talking to a Spring Boot REST API.
 
@@ -16,7 +16,7 @@ Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radic
 - **Pronunciation:** Mandarin audio through the browser's speech synthesis.
 - **AI Help:** a radical tutor backed by the Groq API.
 - **Worksheets:** search or pick characters, choose how many practice boxes per character, and print a writing worksheet.
-- **IB Chinese B course** (`/ib`), following the course's two themes and ten units (*Identities* and *Experiences*). All passages, recordings and questions are original. Each unit has:
+- **IB Chinese B course** (`/ib`), following all five themes of the course in sixteen units: *Identities* and *Experiences* (five units each, as in iChinese 3), then *Human Ingenuity*, *Social Organization* and *Sharing the Planet* (two units each, as in iChinese 4). All passages, recordings and questions are original. Each unit has:
   - three SL reading texts and an HL text in different text types (letters, blogs, interviews, speeches, essays…), each with a word list, exam-style questions that check your answers (short answers, tables, gap fills, matching, true or false with a reason) and good words & phrases;
   - SL and HL listening, read aloud with a different voice for each speaker;
   - SL and HL reading papers laid out like the exam, with numbered lines;
