@@ -167,6 +167,63 @@ export const T3UNIT2 = {
         items: [['希望您能重新考虑这个决定', 'we hope you will reconsider this decision'], ['艺术不一定要放在美术馆里', 'art does not have to hang in a gallery'], ['一面墙，也可以讲一条街的故事', 'a wall can tell the story of a street']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '屏幕里的"完美"',
+      textType: '专栏 Column',
+      meta: [['作者', '方静']],
+      paragraphs: [
+        '十五岁的表妹给我看她手机里的自拍，每一张都皮肤光滑、眼睛很大、下巴很尖。我说："这不太像你。"她理所当然地回答："大家都开美颜啊，不开才奇怪。"',
+        '美颜软件只是一个缩影。打开电视和网络，我们看到的女主角几乎都又白又瘦，男主角几乎都高大、有钱、从不流泪；广告里的妈妈永远在厨房里微笑，爸爸永远在开会。这些形象重复得多了，就悄悄变成了"应该是什么样"的标准。',
+        '问题在于，标准一旦形成，偏离它的人就会感到压力。一项针对青少年的调查发现，经常浏览经过修饰的照片的人，对自己外表的不满明显更多。有人因此节食，有人不敢在没有滤镜的情况下出镜。男孩子也不例外：如果"真正的男人"不能哭，那么一个难过的男孩该怎么办？',
+        '当然，媒体并不是造成刻板印象的唯一原因，观众也有选择。近几年，有越来越多的作品开始呈现不一样的人：身材普通的女主角、做全职爸爸的男人、坐着轮椅追梦的年轻人。这些作品受到欢迎，说明观众其实早就厌倦了千篇一律的"完美"。',
+        '媒体就像一面镜子，但它照出的从来不是全部的世界，而是有人选择让我们看到的那一部分。作为观众，我们能做的，是在看的时候多问一句：这是真的吗？为什么总是这样？',
+        '我没有劝表妹删掉美颜软件，只是陪她拍了一张不加任何滤镜的合照。照片里，她笑得眼睛眯成了一条线。她看了很久，说："其实这样也挺好看的。"'
+      ],
+      words: [
+        ['自拍', 'zìpāi', 'selfie'], ['光滑', 'guānghuá', 'smooth'], ['理所当然', 'lǐ suǒ dāng rán', 'as a matter of course'],
+        ['美颜', 'měiyán', 'beauty filter'], ['缩影', 'suōyǐng', 'epitome, miniature'], ['形象', 'xíngxiàng', 'image, portrayal'],
+        ['标准', 'biāozhǔn', 'standard'], ['偏离', 'piānlí', 'to deviate from'], ['浏览', 'liúlǎn', 'to browse'],
+        ['修饰', 'xiūshì', 'to retouch, to embellish'], ['节食', 'jiéshí', 'to diet'], ['滤镜', 'lǜjìng', 'filter'],
+        ['刻板印象', 'kèbǎn yìnxiàng', 'stereotype'], ['呈现', 'chéngxiàn', 'to present, to show'], ['轮椅', 'lúnyǐ', 'wheelchair'],
+        ['厌倦', 'yànjuàn', 'to be tired of'], ['千篇一律', 'qiān piān yí lǜ', 'all the same, monotonous']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't3u2thq1', type: 'short', q: '1. 表妹的自拍有什么特点？写出一点。', accept: ['光滑', '眼睛很大', '下巴很尖'], model: '皮肤光滑 / 眼睛很大 / 下巴很尖' },
+            { id: 't3u2thq2', type: 'short', q: '2. 表妹为什么开美颜？', accept: ['大家都开'], model: '因为大家都开，不开才奇怪。' },
+            { id: 't3u2thq3', type: 'short', q: '3. 电视和网络里的男主角常常是什么样？写出一点。', accept: ['高大', '有钱', '不流泪'], model: '高大、有钱、从不流泪' },
+            { id: 't3u2thq4', type: 'short', q: '4. 这些形象重复得多了，会变成什么？', accept: ['标准'], model: '变成"应该是什么样"的标准。' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't3u2thq5', type: 'short', q: '5. 调查发现，经常浏览修饰过的照片的人怎么样？', accept: ['不满'], model: '对自己外表的不满明显更多。' },
+            { id: 't3u2thq6', type: 'short', q: '6. 文中哪个成语的意思是"都一样，没有变化"？', accept: ['千篇一律'], model: '千篇一律' },
+            { id: 't3u2thq7', type: 'short', q: '7. 近几年的作品开始呈现哪些不一样的人？写出两种。', parts: [
+              { label: '(i)', accept: ['身材普通', '全职爸爸', '轮椅'], model: '身材普通的女主角' },
+              { label: '(ii)', accept: ['身材普通', '全职爸爸', '轮椅'], model: '做全职爸爸的男人 / 坐轮椅追梦的年轻人' }
+            ] }
+          ] },
+        { instr: '根据⑤和⑥，回答下面的问题。', instrEn: 'Using paragraphs 5–6, answer the questions.',
+          questions: [
+            { id: 't3u2thq8', type: 'short', q: '8. 作者认为媒体照出的是什么？', accept: ['选择', '一部分'], model: '不是全部的世界，而是有人选择让我们看到的那一部分。' },
+            { id: 't3u2thq9', type: 'short', q: '9. 作者为表妹做了什么？', accept: ['合照', '不加', '滤镜'], model: '陪她拍了一张不加任何滤镜的合照。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 't3u2thtf', type: 'tf', items: [
+            { n: 10, stem: '作者认为只有女孩子会受到媒体形象的影响。', answer: false, accept: ['男孩子也不例外'], model: '男孩子也不例外。' },
+            { n: 11, stem: '作者认为媒体是造成刻板印象的唯一原因。', answer: false, accept: ['并不是', '唯一原因'], model: '媒体并不是造成刻板印象的唯一原因。' },
+            { n: 12, stem: '作者劝表妹删掉了美颜软件。', answer: false, accept: ['没有劝'], model: '我没有劝表妹删掉美颜软件。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['标准一旦形成，偏离它的人就会感到压力', 'once a standard forms, anyone who strays from it feels the pressure'], ['早就厌倦了千篇一律的"完美"', 'long tired of the same old "perfection"'], ['笑得眼睛眯成了一条线', 'smiling so hard her eyes became narrow slits']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
