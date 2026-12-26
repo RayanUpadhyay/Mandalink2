@@ -25,6 +25,14 @@ Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radic
 
   Built so far: all five units of *Identities* (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures*, 语言与身份认同 *Language and Identity*) and the first three units of *Experiences* (休闲活动 *Leisure Activities*, 假日和旅行 *Holidays and Travel*, 生活故事 *Life Stories*). Progress is saved in the browser, and you can filter a unit to SL or HL.
 
+- **IGCSE Mandarin course** (`/igcse`), following the five topic areas of Cambridge IGCSE Mandarin as a Foreign Language (0547) in 25 chapters. All passages, recordings and questions are original. Each chapter has:
+  - its learning objectives, the words with pinyin and meaning, grammar notes with examples you can hear, a culture note and a tip;
+  - two reading texts with pinyin over every character (switch it off when you're ready), and exam-style questions including multiple choice;
+  - a listening conversation, speaking questions and a role play with model answers, and two writing tasks with a character counter and a checklist;
+  - the chapter's new characters with stroke order, and a self-assessment checklist.
+
+  Built so far: Unit A *Everyday activities*, chapters 1 to 5 (问候与介绍 *Greetings and introductions*, 家庭和宠物 *Family and pets*, 我的每一天 *Everyday life*, 爱好 *Hobbies*, 饮食 *Eating and drinking*).
+
 **Community and progress**
 - Accounts with email/password or Google Sign-In, forgot-username and password-reset flows.
 - XP, levels and a **leaderboard**.
@@ -44,7 +52,7 @@ Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radic
 
 | Layer | Tech |
 |---|---|
-| Frontend | React 18, Vite 5, React Router 6, Hanzi Writer |
+| Frontend | React 18, Vite 5, React Router 6, Hanzi Writer, pinyin-pro |
 | Backend | Java 17, Spring Boot 3.3 (Web, Data JPA, Security, Validation), JJWT |
 | Database | PostgreSQL in production, H2 file database for local dev |
 | AI | Groq (`openai/gpt-oss-20b` by default) |
@@ -67,9 +75,10 @@ Mandalink2/
     ├── public/              logos, app icons, manifest, service worker, install video, announcements-embed.js
     └── src/
         ├── pages/           Home, Radicals, Flashcards, Quiz, Timed, Stroke, AiHelp,
-        │                    Worksheet, Ib, Leaderboard, Profile, Announcements, Admin, ...
+        │                    Worksheet, Ib, Igcse, Leaderboard, Profile, Announcements, Admin, ...
         ├── components/      Nav, badges, toasts, auth guard, announcement manager
         ├── ib/              IB course content: one file per unit, plus character data
+        ├── igcse/           IGCSE course content: one file per chapter
         ├── styles/          shared styles and the theme
         └── utils/           speech, badges, themes, image resizing
 ```
