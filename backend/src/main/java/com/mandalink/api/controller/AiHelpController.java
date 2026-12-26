@@ -5,6 +5,9 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.client.RestClient;
+import org.springframework.web.client.RestClientResponseException;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.util.List;
 import java.util.Map;
@@ -13,10 +16,13 @@ import java.util.Map;
 @RequestMapping("/api/ai")
 public class AiHelpController {
 
+    private static final Logger log = LoggerFactory.getLogger(AiHelpController.class);
+
     @Value("${app.groq.api-key:}")
     private String groqApiKey;
 
-    @Value("${app.groq.model:llama-3.1-8b-instant}")
+    // llama-3.1-8b-instant was shut down by Groq on 16 Aug 2026; openai/gpt-oss-20b is its replacement.
+    @Value("${app.groq.model:openai/gpt-oss-20b}")
     private String groqModel;
 
     public record ChatRequest(String message) {}
@@ -59,7 +65,15 @@ public class AiHelpController {
             String reply = (String) message.get("content");
 
             return new ChatResponse(true, reply);
+        } catch (RestClientResponseException e) {
+            // Log Groq's own error (bad key, retired model, rate limit...) so it shows in the server logs.
+            log.warn("Groq returned {} for model {}: {}", e.getStatusCode().value(), groqModel, e.getResponseBodyAsString());
+            String msg = e.getStatusCode().value() == 429
+                ? "The AI tutor is busy right now. Try again in a minute."
+                : "Something went wrong reaching the AI tutor. Try again in a moment.";
+            return new ChatResponse(false, msg);
         } catch (Exception e) {
+            log.warn("AI tutor request failed", e);
             return new ChatResponse(false, "Something went wrong reaching the AI tutor. Try again in a moment.");
         }
     }
