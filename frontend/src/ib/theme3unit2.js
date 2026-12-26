@@ -310,6 +310,103 @@ export const T3UNIT2 = {
       ]
     },
 
+    // ---------------------------------------------------------------- Exam reading SL
+    {
+      id: 'read-sl', kind: 'exam', level: 'SL',
+      label: '阅读', labelEn: 'Reading (SL)',
+      title: '山里孩子拍电影',
+      textType: '新闻报道 News report',
+      lines: [
+        '在一个只有两百多户人家的小山村，十二个小学生用一部旧手机拍',
+        '出了一部二十分钟的电影《放羊的路》，最近在县里的文化节上放',
+        '映，获得了观众的热烈掌声。',
+        '这个项目是由一位来村里支教的年轻老师发起的。他发现，孩子们',
+        '很少有机会看电影，更不知道电影是怎么拍出来的。于是，他每个',
+        '星期五下午给他们上一节"电影课"，从写故事、画分镜开始教起。',
+        '电影讲的是一个小女孩每天放学后帮爷爷放羊的故事。剧本是孩子',
+        '们一起写的，演员是他们自己，道具也是从家里拿来的。拍摄用了',
+        '整整一个暑假，最难的是天气：一下雨，山路就变得很滑，只能停拍。',
+        '扮演小女孩的林小花说，她以前很害羞，现在敢在大家面前说话了。',
+        '"我想让城里的人看看我们这里的山，还有我爷爷。"老师说，他会',
+        '把这部电影上传到网上，下学期还打算教孩子们剪辑。'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 't3u2rsq1', type: 'short', q: '1. 孩子们用什么拍电影？', accept: ['旧手机', '手机'], model: '一部旧手机' },
+            { id: 't3u2rsq2', type: 'short', q: '2. 这部电影有多长？', accept: ['二十分钟', '20分钟'], model: '二十分钟' },
+            { id: 't3u2rsq3', type: 'short', q: '3. 电影在哪里放映？', accept: ['文化节'], model: '县里的文化节上' }
+          ] },
+        { instr: '根据第4–9行，回答下面的问题。', instrEn: 'Using lines 4–9, answer the questions.',
+          questions: [
+            { id: 't3u2rsq4', type: 'table', rows: [
+              { label: '4. 谁发起了这个项目', accept: ['支教', '老师'], model: '一位来村里支教的年轻老师' },
+              { label: '5. "电影课"在什么时候上', accept: ['星期五下午'], model: '每个星期五下午' }
+            ] },
+            { id: 't3u2rsq6', type: 'short', q: '6. 拍摄时最大的困难是什么？', accept: ['天气', '下雨', '滑'], model: '天气：一下雨山路很滑，只能停拍。' }
+          ] },
+        { instr: '根据第7–12行，判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'Lines 7–12: true or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 't3u2rstf', type: 'tf', items: [
+            { n: 7, stem: '电影的剧本是老师一个人写的。', answer: false, accept: ['孩子们一起写的'], model: '剧本是孩子们一起写的。' },
+            { n: 8, stem: '拍电影用的道具是从家里拿来的。', answer: true, accept: ['家里拿来'], model: '道具也是从家里拿来的。' },
+            { n: 9, stem: '林小花以前很敢在大家面前说话。', answer: false, accept: ['害羞'], model: '她以前很害羞。' },
+            { n: 10, stem: '老师下学期打算教孩子们剪辑。', answer: true, accept: ['剪辑'], model: '下学期还打算教孩子们剪辑。' }
+          ] }] }
+      ]
+    },
+
+    // ---------------------------------------------------------------- Exam reading HL
+    {
+      id: 'read-hl', kind: 'exam', level: 'HL',
+      label: '阅读', labelEn: 'Reading (HL)',
+      title: '艺术一定要"有用"吗？',
+      textType: '专栏 Column',
+      lines: [
+        '每到学校安排课程的时候，美术和音乐总是最先被"让位"的科目。',
+        '理由听上去很充分：考试不考，将来找工作也用不上。在很多人眼',
+        '里，艺术是一种可有可无的奢侈品，有时间、有钱的时候才去碰一碰。',
+        '可是，"有用"的标准是谁定的？一首歌不能帮你解出一道数学题，',
+        '却可能在你最低落的时候陪你走过一个晚上；一幅画不能直接带来',
+        '收入，却可能让你第一次注意到窗外的光线有多美。艺术的价值，',
+        '往往不在于它能"换"来什么，而在于它让我们成为什么样的人。',
+        '也有人从另一个角度为艺术辩护：学习艺术可以培养观察力、想象',
+        '力和耐心，这些能力在科学研究和工作中同样重要。不少科学家都',
+        '有艺术方面的爱好，有的甚至说，灵感来自于一次听音乐会的经历。',
+        '然而，如果我们只是为了这些"附带的好处"才学艺术，似乎又落入',
+        '了另一种功利的思维。一个孩子画画，不需要先证明画画能让他数',
+        '学更好；一个老人学唱歌，也不需要有任何"成果"。',
+        '也许，我们需要的是换一个问题：与其问艺术有什么用，不如问，',
+        '一个没有艺术的生活，会少了什么？'
+      ],
+      groups: [
+        { instr: '根据第1–3行，回答下面的问题。', instrEn: 'Using lines 1–3, answer the questions.',
+          questions: [
+            { id: 't3u2rhq1', type: 'short', q: '1. 学校安排课程时，哪些科目最先被"让位"？', accept: ['美术', '音乐'], model: '美术和音乐' },
+            { id: 't3u2rhq2', type: 'short', q: '2. 人们认为这些科目可以"让位"的理由是什么？写出一点。', accept: ['不考', '用不上'], model: '考试不考 / 将来找工作也用不上' },
+            { id: 't3u2rhq3', type: 'short', q: '3. 文中哪个词语的意思是"有没有都可以，不重要"？', accept: ['可有可无'], model: '可有可无' }
+          ] },
+        { instr: '根据第4–10行，回答下面的问题。', instrEn: 'Using lines 4–10, answer the questions.',
+          questions: [
+            { id: 't3u2rhq4', type: 'short', q: '4. 作者认为艺术的价值在于什么？', accept: ['成为什么样的人'], model: '在于它让我们成为什么样的人。' },
+            { id: 't3u2rhq5', type: 'short', q: '5. 学习艺术可以培养哪些能力？写出两种。', parts: [
+              { label: '(i)', accept: ['观察', '想象', '耐心'], model: '观察力' },
+              { label: '(ii)', accept: ['观察', '想象', '耐心'], model: '想象力 / 耐心' }
+            ] }
+          ] },
+        { instr: '根据第11–15行，回答下面的问题。', instrEn: 'Using lines 11–15, answer the questions.',
+          questions: [
+            { id: 't3u2rhq6', type: 'short', q: '6. 作者认为，只为了"附带的好处"学艺术有什么问题？', accept: ['功利'], model: '又落入了另一种功利的思维。' },
+            { id: 't3u2rhq7', type: 'short', q: '7. 作者建议我们换一个什么问题？', accept: ['少了什么'], model: '一个没有艺术的生活，会少了什么？' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify. Both parts are needed to score.',
+          questions: [{ id: 't3u2rhtf', type: 'tf', items: [
+            { n: 8, stem: '作者认为一首歌能帮人解数学题。', answer: false, accept: ['不能帮你解'], model: '一首歌不能帮你解出一道数学题。' },
+            { n: 9, stem: '有的科学家说灵感来自听音乐会的经历。', answer: true, accept: ['音乐会'], model: '有的甚至说，灵感来自于一次听音乐会的经历。' },
+            { n: 10, stem: '作者认为老人学唱歌一定要有成果。', answer: false, accept: ['不需要有任何'], model: '一个老人学唱歌，也不需要有任何"成果"。' }
+          ] }] }
+      ]
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
