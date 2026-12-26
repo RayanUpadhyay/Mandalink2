@@ -23,7 +23,7 @@ Mandalink teaches **5,000 Chinese characters, starting with the 214 Kangxi radic
   - SL and HL writing prompts with a character counter, a format checklist for each text type, and drafts saved in the browser (copy or download them);
   - the unit's new characters, each with its radical, structure, stroke-order animation and tracing practice.
 
-  Built so far: all five units of *Identities* (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures*, 语言与身份认同 *Language and Identity*) and the first three units of *Experiences* (休闲活动 *Leisure Activities*, 假日和旅行 *Holidays and Travel*, 生活故事 *Life Stories*). Progress is saved in the browser, and you can filter a unit to SL or HL.
+  Built so far: all five units of *Identities* (生活方式 *Lifestyle*, 健康和幸福 *Health and Well-being*, 信念和价值观 *Beliefs and Values*, 次文化 *Subcultures*, 语言与身份认同 *Language and Identity*) and the first three units of *Experiences* (休闲活动 *Leisure Activities*, 假日和旅行 *Holidays and Travel*, 生活故事 *Life Stories*), and both units of *Human Ingenuity* (技术和科技创新 *Technology and Scientific Innovation*, 娱乐、交流和艺术表达 *Entertainment, Communication and Artistic Expressions*). Progress is saved in the browser, and you can filter a unit to SL or HL.
 
 - **IGCSE Mandarin course** (`/igcse`), following the five topic areas of Cambridge IGCSE Mandarin as a Foreign Language (0547) in 25 chapters. All passages, recordings and questions are original. Each chapter has:
   - its learning objectives, the words with pinyin and meaning, grammar notes with examples you can hear, a culture note and a tip;

@@ -9,12 +9,14 @@ import { UNIT5 } from '../ib/unit5.js'
 import { T2UNIT1 } from '../ib/theme2unit1.js'
 import { T2UNIT2 } from '../ib/theme2unit2.js'
 import { T2UNIT3 } from '../ib/theme2unit3.js'
+import { T3UNIT1 } from '../ib/theme3unit1.js'
+import { T3UNIT2 } from '../ib/theme3unit2.js'
 import CHAR_INFO from '../ib/charInfo.json'
 import { speakChinese, isSpeechSupported } from '../utils/speech.js'
 import './Ib.css'
 
 // ---------------------------------------------------------------- course map
-// Mirrors the iChinese 3 and 4 contents: Themes 1 and 2 have five units each, Themes 3 to 5 two each. Theme 1 (Units 1 to 5) and Theme 2 Units 1 to 3 are built so far.
+// Mirrors the iChinese 3 and 4 contents: Themes 1 and 2 have five units each, Themes 3 to 5 two each. Theme 1 (Units 1 to 5) and Theme 2 Units 1 to 3 and Theme 3 are built so far.
 const COURSE = [
   { no: 1, zh: '身份认同', en: 'Identities', units: [
     { no: 1, zh: '生活方式', en: 'Lifestyle', data: UNIT1 },
@@ -32,8 +34,8 @@ const COURSE = [
   ] },
   // Themes 3 to 5 follow iChinese 4: two units each.
   { no: 3, zh: '人类发明创造', en: 'Human Ingenuity', units: [
-    { no: 1, zh: '技术和科技创新', en: 'Technology and Scientific Innovation' },
-    { no: 2, zh: '娱乐、交流和艺术表达', en: 'Entertainment, Communication and Artistic Expressions' }
+    { no: 1, zh: '技术和科技创新', en: 'Technology and Scientific Innovation', data: T3UNIT1 },
+    { no: 2, zh: '娱乐、交流和艺术表达', en: 'Entertainment, Communication and Artistic Expressions', data: T3UNIT2 }
   ] },
   { no: 4, zh: '社会组织', en: 'Social Organization', units: [
     { no: 1, zh: '教育、社会关系和职场工作', en: 'Education, Social Relationships and the Working World' },
@@ -44,7 +46,7 @@ const COURSE = [
     { no: 2, zh: '平等、和平与冲突和伦理', en: 'Equality, Peace and Conflict and Ethics' }
   ] }
 ]
-const UNITS = { u1: UNIT1, u2: UNIT2, u3: UNIT3, u4: UNIT4, u5: UNIT5, t2u1: T2UNIT1, t2u2: T2UNIT2, t2u3: T2UNIT3 }
+const UNITS = { u1: UNIT1, u2: UNIT2, u3: UNIT3, u4: UNIT4, u5: UNIT5, t2u1: T2UNIT1, t2u2: T2UNIT2, t2u3: T2UNIT3, t3u1: T3UNIT1, t3u2: T3UNIT2 }
 const CIRCLED = ['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧', '⑨', '⑩']
 
 // ---------------------------------------------------------------- progress (saved in this browser)
