@@ -167,6 +167,61 @@ export const T3UNIT1 = {
         items: [['你问它一百遍，它也会耐心地回答一百遍', 'ask it a hundred times and it will patiently answer a hundred times'], ['教育不只是传授知识', 'education is more than passing on knowledge'], ['很难写成程序', 'hard to write into a program']] }
     },
 
+    // ---------------------------------------------------------------- HL Text
+    {
+      id: 'texthl', kind: 'text', level: 'HL',
+      label: '高级课文', labelEn: 'HL Text',
+      title: '当机器也会写诗',
+      textType: '专栏 Column',
+      meta: [['作者', '叶知秋']],
+      paragraphs: [
+        '前几天，我在网上读到一首写秋天的小诗，用词干净，节奏也很好，最后一句让我想了很久。往下一看，才发现作者不是人，而是一个人工智能程序。那一刻，我心里有些说不清的滋味。',
+        '这几年，人工智能的进步快得惊人。它能在几秒钟内写出一篇文章，画出一幅画，甚至谱出一首曲子。于是有人担心：如果机器什么都会，人类的创造力还有什么价值？作家、画家和音乐家，会不会有一天也被代替？',
+        '我的看法没有那么悲观。人工智能之所以会"写诗"，是因为它读过人类写下的无数首诗，从中找出了词语排列的规律。换句话说，它是在重新组合人类已经有的东西。它可以写得很像，却不知道自己写的是什么。',
+        '而人写诗，往往是因为心里有话不得不说。杜甫写"国破山河在"，背后是战乱中的亲身经历；一个孩子写下"妈妈的手有点儿粗"，背后是真实的观察和爱。诗句之所以打动人，不只是因为写得美，更是因为读者知道，在文字的另一头，有一个真实的人在感受。',
+        '当然，人工智能也可以成为创作的好工具。有的作家用它来找灵感，有的设计师用它很快试出十几种方案，再从中挑选、修改。工具本身没有好坏，关键在于用的人是把思考交给了它，还是用它来帮助自己思考。',
+        '所以，与其担心机器抢走我们的创造力，不如问问自己：在这个什么都能"生成"的时代，我还有没有非说不可的话？'
+      ],
+      words: [
+        ['节奏', 'jiézòu', 'rhythm'], ['滋味', 'zīwèi', 'feeling, taste'], ['人工智能', 'réngōng zhìnéng', 'artificial intelligence'],
+        ['惊人', 'jīngrén', 'astonishing'], ['谱曲', 'pǔqǔ', 'to compose music'], ['创造力', 'chuàngzàolì', 'creativity'],
+        ['价值', 'jiàzhí', 'value'], ['悲观', 'bēiguān', 'pessimistic'], ['无数', 'wúshù', 'countless'],
+        ['规律', 'guīlǜ', 'pattern, law'], ['组合', 'zǔhé', 'to combine'], ['战乱', 'zhànluàn', 'war and chaos'],
+        ['亲身', 'qīnshēn', 'personal, first-hand'], ['打动', 'dǎdòng', 'to move, to touch'], ['灵感', 'línggǎn', 'inspiration'],
+        ['方案', 'fāng\'àn', 'design, plan'], ['生成', 'shēngchéng', 'to generate']
+      ],
+      groups: [
+        { instr: '根据①和②，回答下面的问题。', instrEn: 'Using paragraphs 1–2, answer the questions.',
+          questions: [
+            { id: 't3u1thq1', type: 'short', q: '1. 作者读到的那首诗是谁写的？', accept: ['人工智能', '程序'], model: '一个人工智能程序。' },
+            { id: 't3u1thq2', type: 'short', q: '2. 人工智能能做哪些创作？写出两种。', parts: [
+              { label: '(i)', accept: ['文章', '画', '曲子', '诗'], model: '写文章' },
+              { label: '(ii)', accept: ['文章', '画', '曲子', '诗'], model: '画画 / 谱曲' }
+            ] },
+            { id: 't3u1thq3', type: 'short', q: '3. 有人担心什么？', accept: ['创造力', '代替', '价值'], model: '人类的创造力会失去价值，作家、画家和音乐家会被代替。' }
+          ] },
+        { instr: '根据③和④，回答下面的问题。', instrEn: 'Using paragraphs 3–4, answer the questions.',
+          questions: [
+            { id: 't3u1thq4', type: 'short', q: '4. 作者认为，人工智能为什么会"写诗"？', accept: ['读过', '规律', '组合'], model: '它读过无数首人类的诗，找出了词语排列的规律，把已有的东西重新组合。' },
+            { id: 't3u1thq5', type: 'short', q: '5. 文中哪个词的意思是"不好的事会发生，看不到希望"？', accept: ['悲观'], model: '悲观' },
+            { id: 't3u1thq6', type: 'short', q: '6. 作者认为，人写的诗为什么能打动人？', accept: ['真实的人', '感受'], model: '因为读者知道文字的另一头有一个真实的人在感受。' }
+          ] },
+        { instr: '根据⑤和⑥，回答下面的问题。', instrEn: 'Using paragraphs 5–6, answer the question.',
+          questions: [
+            { id: 't3u1thq7', type: 'short', q: '7. 作者认为用人工智能的关键是什么？', accept: ['思考'], model: '是把思考交给了它，还是用它来帮助自己思考。' }
+          ] },
+        { instr: '判断下面叙述的对错，并以文章内容说明理由。两个部分都答对才能得分。', instrEn: 'True or false? Justify with words from the text. Both parts are needed to score.',
+          questions: [{ id: 't3u1thtf', type: 'tf', items: [
+            { n: 8, stem: '作者一开始就知道那首诗是人工智能写的。', answer: false, accept: ['往下一看', '才发现'], model: '往下一看，才发现作者不是人。' },
+            { n: 9, stem: '作者对人工智能的发展很悲观。', answer: false, accept: ['没有那么悲观'], model: '我的看法没有那么悲观。' },
+            { n: 10, stem: '作者认为人工智能可以成为创作的工具。', answer: true, accept: ['好工具'], model: '人工智能也可以成为创作的好工具。' }
+          ] }] }
+      ],
+      post: { title: '好词好句', titleEn: 'Good words & phrases',
+        task: '从课文中找出下面词句，并写出对应的英文意思。',
+        items: [['心里有些说不清的滋味', 'a feeling I could not quite name'], ['与其……，不如……', 'rather than…, it is better to…'], ['非说不可的话', 'something one simply has to say']] }
+    },
+
     // ---------------------------------------------------------------- New characters
     { id: 'characters', kind: 'characters', level: 'SL/HL', label: '生字', labelEn: 'New characters', title: '生字 New characters' }
   ]
