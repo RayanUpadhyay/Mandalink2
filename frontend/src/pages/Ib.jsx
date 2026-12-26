@@ -357,9 +357,10 @@ function withPinyin(text, pinyinFn) {
   return text.split(/(\{\{\d+\}\})/).map((part, i) => {
     const m = part.match(/\{\{(\d+)\}\}/)
     if (m) return <span key={i} className="ib-gap-mark">【-{m[1]}-】</span>
-    return <Fragment key={i}>{pinyinFn(part, { type: 'all' }).map((c, k) => c.isZh
-      ? <ruby key={k}>{c.origin}<rt>{c.pinyin}</rt></ruby>
-      : <Fragment key={k}>{c.origin}</Fragment>)}</Fragment>
+    // punctuation and digits get an empty line of pinyin too, so everything sits on one baseline
+    return <Fragment key={i}>{pinyinFn(part, { type: 'all' }).map((c, k) => (
+      <ruby key={k}>{c.origin}<rt>{c.isZh ? c.pinyin : '\u00a0'}</rt></ruby>
+    ))}</Fragment>
   })
 }
 

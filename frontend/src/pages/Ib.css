@@ -164,6 +164,8 @@
 
 /* pinyin over characters */
 .ib-py-toggle { display: block; margin: 0 0 10px auto; }
-.ib-passage p.ib-ruby { line-height: 2.6; }
-.ib-ruby ruby { ruby-position: over; }
-.ib-ruby rt { font-size: 0.55em; color: var(--text-low); font-family: system-ui, sans-serif; letter-spacing: 0; }
+.ib-passage p.ib-ruby { line-height: 2.3; }
+/* each character sits in a column as wide as its pinyin, so syllables never run together */
+.ib-ruby ruby { display: inline-flex; flex-direction: column-reverse; align-items: center; vertical-align: bottom; margin: 0 1px; }
+.ib-ruby .ib-gap-mark, .ib-ruby .ib-pnum { vertical-align: bottom; }
+.ib-ruby rt { display: block; font-size: 0.52em; line-height: 1.2; color: var(--text-low); font-family: system-ui, sans-serif; letter-spacing: 0; }
