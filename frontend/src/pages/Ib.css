@@ -153,3 +153,19 @@
 
 /* interview passages put each speaker on its own line */
 .ib-passage p { white-space: pre-line; }
+
+/* multiple choice (IGCSE) */
+.ib-mc { padding: 10px 0; border-top: 1px dashed var(--panel-border); }
+.ib-mc:first-child { border-top: 0; }
+.ib-mc-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 8px; }
+.ib-mc-opts button { text-align: left; border: 1.5px solid var(--panel-border); background: #fff; border-radius: 10px; padding: 8px 12px; font: inherit; cursor: pointer; }
+.ib-mc-opts button b { color: var(--blue); margin-right: 6px; }
+.ib-mc-opts button.on { border-color: var(--blue); background: #eaf2fb; }
+
+/* pinyin over characters */
+.ib-py-toggle { display: block; margin: 0 0 10px auto; }
+.ib-passage p.ib-ruby { line-height: 2.3; }
+/* each character sits in a column as wide as its pinyin, so syllables never run together */
+.ib-ruby ruby { display: inline-flex; flex-direction: column-reverse; align-items: center; vertical-align: bottom; margin: 0 1px; }
+.ib-ruby .ib-gap-mark, .ib-ruby .ib-pnum { vertical-align: bottom; }
+.ib-ruby rt { display: block; font-size: 0.52em; line-height: 1.2; color: var(--text-low); font-family: system-ui, sans-serif; letter-spacing: 0; }

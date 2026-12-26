@@ -6,6 +6,7 @@ import './Nav.css'
 const LINKS = [
   { to: '/', label: 'Home' },
   { to: '/ib', label: 'IB' },
+  { to: '/igcse', label: 'IGCSE' },
   { to: '/radicals', label: 'Radicals' },
   { to: '/flashcards', label: 'Flashcards' },
   { to: '/quiz', label: 'Quiz' },

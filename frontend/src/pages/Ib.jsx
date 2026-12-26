@@ -63,7 +63,7 @@ export function IbHome() {
           line references, structured listening, essay writing with text-type guides, and new characters with radicals
           and stroke order.
         </p>
-        <div className="ib-hero-note">IGCSE Chinese is coming in a later phase.</div>
+        <div className="ib-hero-note">Studying for IGCSE instead? <Link to="/igcse">Try the IGCSE Mandarin course →</Link></div>
       </div>
       {COURSE.map(theme => (
         <section key={theme.no} className="ib-theme">
@@ -172,6 +172,7 @@ function scoreAll(groups, answers, review) {
   const result = {}
   groups.forEach(g => g.questions.forEach(q => {
     if (q.type === 'gap') q.gaps.forEach(gp => { total++; const ok = (answers[`${q.id}-${gp.n}`] || '').trim() === gp.answer; result[`${q.id}-${gp.n}`] = ok ? 'right' : 'wrong'; if (ok) score++ })
+    else if (q.type === 'mc') q.items.forEach(it => { total++; const ok = (answers[`${q.id}-${it.n}`] || '') === it.answer; result[`${q.id}-${it.n}`] = ok ? 'right' : 'wrong'; if (ok) score++ })
     else if (q.type === 'match') q.items.forEach(it => { total++; const ok = (answers[`${q.id}-${it.n}`] || '') === it.answer; result[`${q.id}-${it.n}`] = ok ? 'right' : 'wrong'; if (ok) score++ })
     else if (q.type === 'tf') q.items.forEach(it => {
       total++; const k = `${q.id}-${it.n}`
@@ -273,6 +274,20 @@ function QuestionBlock({ unit, s }) {
                   </div>
                 </>
               )}
+              {q.type === 'mc' && q.items.map(it => {
+                const k = `${q.id}-${it.n}`
+                return (
+                  <div key={it.n} className="ib-mc">
+                    <div className="ib-q-text">{it.n}. {it.stem}</div>
+                    <div className="ib-mc-opts">
+                      {Object.entries(it.options).map(([letter, text]) => (
+                        <button key={letter} className={answers[k] === letter ? 'on' : ''} onClick={() => setA(k, letter)}><b>{letter}</b> {text}</button>
+                      ))}
+                    </div>
+                    <Mark st={st(k)} model={checked && result[k] !== 'right' ? `${it.answer} ${it.options[it.answer]}` : null} />
+                  </div>
+                )
+              })}
               {q.type === 'match' && (
                 <div className="ib-match">
                   <div>{q.items.map(it => (
@@ -326,15 +341,41 @@ function renderGaps(text) {
   })
 }
 
+// Pinyin over each character (IGCSE's early chapters). pinyin-pro only loads when it's switched on.
+function usePinyin(on) {
+  const [fn, setFn] = useState(null)
+  useEffect(() => {
+    if (!on) { setFn(null); return }
+    let live = true
+    import('pinyin-pro').then(m => { if (live) setFn(() => m.pinyin) }).catch(() => {})
+    return () => { live = false }
+  }, [on])
+  return on ? fn : null
+}
+
+function withPinyin(text, pinyinFn) {
+  return text.split(/(\{\{\d+\}\})/).map((part, i) => {
+    const m = part.match(/\{\{(\d+)\}\}/)
+    if (m) return <span key={i} className="ib-gap-mark">【-{m[1]}-】</span>
+    // punctuation and digits get an empty line of pinyin too, so everything sits on one baseline
+    return <Fragment key={i}>{pinyinFn(part, { type: 'all' }).map((c, k) => (
+      <ruby key={k}>{c.origin}<rt>{c.isZh ? c.pinyin : '\u00a0'}</rt></ruby>
+    ))}</Fragment>
+  })
+}
+
 function TextLesson({ unit, s }) {
   const [showPost, setShowPost] = useState(false)
+  const [py, setPy] = useState(!!unit.pinyin)
+  const pyFn = usePinyin(py)
   return (
     <>
       <div className="ib-type-chip">{s.textType}</div>
       <article className="card ib-passage">
         {s.meta && <div className="ib-meta">{s.meta.map(([k, v]) => <div key={k}><b>{k}：</b>{v}</div>)}</div>}
+        {unit.pinyin && <button className="ib-linkbtn ib-py-toggle" onClick={() => setPy(v => !v)}>{py ? '隐藏拼音 Hide pinyin' : '显示拼音 Show pinyin'}</button>}
         {s.paragraphs.map((p, i) => (
-          <p key={i}><span className="ib-pnum">{CIRCLED[i]}</span>{renderGaps(p)}</p>
+          <p key={i} className={pyFn ? 'ib-ruby' : ''}><span className="ib-pnum">{CIRCLED[i]}</span>{pyFn ? withPinyin(p, pyFn) : renderGaps(p)}</p>
         ))}
         {isSpeechSupported() && <button className="btn ib-listen-btn" onClick={() => speakChinese(s.paragraphs.join('').replace(/\{\{\d+\}\}/g, '…'))}>🔊 朗读全文</button>}
       </article>
@@ -446,19 +487,27 @@ function ExamReading({ unit, s }) {
 // ---------------------------------------------------------------- Writing (写作)
 const hanCount = t => (t.match(/\p{Script=Han}/gu) || []).length
 
+// IB units give sl and hl; an IGCSE chapter gives its own list of tasks.
+const writingTasks = s => s.tasks || [
+  { key: 'sl', label: 'SL · 300–480字', ...s.sl },
+  { key: 'hl', label: 'HL · 540–720字', ...s.hl }
+]
+
 function Writing({ unit, s }) {
-  const [lvl, setLvl] = useState('sl')
-  const cfg = s[lvl]
+  const tasks = writingTasks(s)
+  const [lvl, setLvl] = useState(tasks[0].key)
+  const cfg = tasks.find(t => t.key === lvl) || tasks[0]
   const [promptId, setPromptId] = useState(cfg.prompts[0].id)
   const prompt = cfg.prompts.find(p => p.id === promptId) || cfg.prompts[0]
-  const [ttype, setTtype] = useState(prompt.types[0])
+  const types = prompt.types || []
+  const [ttype, setTtype] = useState(types[0] || '')
   const key = `mandalink_ib_essay_${unit.id}_${prompt.id}`
   const [text, setText] = useState('')
   const [saved, setSaved] = useState(false)
 
-  useEffect(() => { setPromptId(s[lvl].prompts[0].id) }, [lvl])
+  useEffect(() => { setPromptId(cfg.prompts[0].id) }, [lvl])
   useEffect(() => {
-    try { const d = JSON.parse(localStorage.getItem(key)); setText(d ? d.text : ''); setTtype(d && prompt.types.includes(d.type) ? d.type : prompt.types[0]) } catch { setText('') }
+    try { const d = JSON.parse(localStorage.getItem(key)); setText(d ? d.text : ''); setTtype(d && types.includes(d.type) ? d.type : (types[0] || '')) } catch { setText('') }
   }, [key])
   useEffect(() => {
     const t = setTimeout(() => { try { localStorage.setItem(key, JSON.stringify({ text, type: ttype, at: Date.now() })); setSaved(true); if (text) saveProgress(unit.id, s.id, 0, 0) } catch {} }, 600)
@@ -469,34 +518,35 @@ function Writing({ unit, s }) {
   const [lo, hi] = cfg.range
   const state = n < lo ? 'under' : n > hi ? 'over' : 'ok'
   const download = () => {
-    const blob = new Blob([`${prompt.text}\n文本类型：${ttype}\n字数：${n}\n\n${text}`], { type: 'text/plain;charset=utf-8' })
-    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `IB-${unit.zh}-${ttype}.txt`; a.click()
+    const blob = new Blob([`${prompt.text}\n${ttype ? `文本类型：${ttype}\n` : ''}字数：${n}\n\n${text}`], { type: 'text/plain;charset=utf-8' })
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `${unit.course || 'IB'}-${unit.zh}${ttype ? `-${ttype}` : ''}.txt`; a.click()
   }
-  const guide = TEXT_TYPES[ttype]
+  const guide = prompt.guide || TEXT_TYPES[ttype]
 
   return (
     <>
       <div className="ib-level-toggle">
-        <button className={lvl === 'sl' ? 'on' : ''} onClick={() => setLvl('sl')}>SL · 300–480字</button>
-        <button className={lvl === 'hl' ? 'on' : ''} onClick={() => setLvl('hl')}>HL · 540–720字</button>
+        {tasks.map(t => <button key={t.key} className={lvl === t.key ? 'on' : ''} onClick={() => setLvl(t.key)}>{t.label}</button>)}
       </div>
       <p className="helper">{cfg.instr}</p>
       <div className="ib-prompts">
         {cfg.prompts.map((p, i) => (
           <button key={p.id} className={`card ib-prompt ${p.id === prompt.id ? 'on' : ''}`} onClick={() => setPromptId(p.id)}>
             <b>{i + 1}.</b> {p.text}
-            <span className="ib-prompt-types">{p.types.map(t => <i key={t}>◆ {t}</i>)}</span>
+            {p.types && p.types.length > 0 && <span className="ib-prompt-types">{p.types.map(t => <i key={t}>◆ {t}</i>)}</span>}
           </button>
         ))}
       </div>
       <div className="ib-write-grid">
         <div className="card ib-editor">
           <div className="ib-editor-top">
-            <label>文本类型
-              <select value={ttype} onChange={e => setTtype(e.target.value)}>
-                {prompt.types.map(t => <option key={t} value={t}>{t} {TEXT_TYPES[t] ? TEXT_TYPES[t].en : ''}</option>)}
-              </select>
-            </label>
+            {types.length > 0 ? (
+              <label>文本类型
+                <select value={ttype} onChange={e => setTtype(e.target.value)}>
+                  {types.map(t => <option key={t} value={t}>{t} {TEXT_TYPES[t] ? TEXT_TYPES[t].en : ''}</option>)}
+                </select>
+              </label>
+            ) : <span />}
             <span className={`ib-count ${state}`}>{n} 字 <small>（{lo}–{hi}）</small></span>
           </div>
           <div className="ib-meter"><div className={state} style={{ width: `${Math.min(100, (n / hi) * 100)}%` }} /></div>
@@ -509,7 +559,7 @@ function Writing({ unit, s }) {
         </div>
         {guide && (
           <aside className="card ib-guide">
-            <div className="ib-instr">{ttype} 格式要点 <span>{guide.en} checklist</span></div>
+            <div className="ib-instr">{ttype ? `${ttype} 格式要点` : '写作要点'} <span>{guide.en} checklist</span></div>
             <ul>{guide.tips.map(t => <li key={t}>{t}</li>)}</ul>
           </aside>
         )}
@@ -585,3 +635,6 @@ function Characters({ unit }) {
     </>
   )
 }
+
+// Shared with the IGCSE course (pages/Igcse.jsx).
+export { TextLesson, Listening, ExamReading, Writing, Characters, WordList, loadProgress, saveProgress, KIND_ICON }
